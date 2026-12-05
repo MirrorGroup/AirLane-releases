@@ -42,7 +42,7 @@ The left navigation is organized into seven numbered modules:
 
 ### Dashboard: connection status at a glance
 
-![AirLane dashboard: connection card, live traffic and network health](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/dashboard.png)
+![AirLane dashboard: connection card, live traffic and network health](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/dashboard.png)
 
 1. **Navigation** — seven numbered modules: Dashboard, Network, Subscriptions, Policies, Insights, Tools, Settings
 2. **Connection card** — current exit node, protocol and latency; the play button connects / disconnects
@@ -52,7 +52,7 @@ The left navigation is organized into seven numbered modules:
 
 The route path under the dashboard draws the full chain a request walks:
 
-![Route path visualization and the exit selection table](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/route-path.png)
+![Route path visualization and the exit selection table](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/route-path.png)
 
 1. **Route chain** — local IP → TUN inbound → domain sniffing (Sniff + Fake-IP) → rule matching → exit group → current exit → exit IP
 2. **Rule matching** — shows the matched policy and rule count
@@ -61,17 +61,17 @@ The route path under the dashboard draws the full chain a request walks:
 
 ### Network: exit groups and LAN sharing
 
-![Exit groups: AI, streaming, social and more](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/exit-groups.png)
+![Exit groups: AI, streaming, social and more](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/exit-groups.png)
 
 Exits are grouped **by purpose**: AI services via the US, streaming via Germany, social via the UK — each group has its own selector and never interferes with the others.
 
-![LAN sharing settings](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/lan-share.png)
+![LAN sharing settings](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/lan-share.png)
 
 Turn on **LAN sharing** and phones, TVs and tablets can use the computer's exits as a proxy (default port 7891, optional access auth) — no per-device setup needed.
 
 ### Subscriptions: nodes and configs
 
-![Add config: remote subscription, local file, manual node](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/add-subscription.png)
+![Add config: remote subscription, local file, manual node](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/add-subscription.png)
 
 Three import paths: remote subscription URL, local file, or a single manual node — with scheduled auto-update and provider management.
 
@@ -86,7 +86,7 @@ Advanced subscription features:
 
 ### Policies: the heart of AirLane
 
-![Policy overview: classifiers, behaviors, policies and exit pools](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/policy-overview.png)
+![Policy overview: classifiers, behaviors, policies and exit pools](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/policy-overview.png)
 
 All traffic flows through a four-layer model:
 
@@ -99,7 +99,7 @@ All traffic flows through a four-layer model:
 
 Rule sets support GEOSITE, GEOIP, remote rule-providers and built-in local sets (e.g. AirLane-AI, AirLane-Ads).
 
-![Route chain: the compiled match order](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/route-chain.png)
+![Route chain: the compiled match order](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/route-chain.png)
 
 The **route chain** shows the real match order after your policies compile into sing-box — not a config file, but the running route table, with per-rule hit counts. Companion tools:
 
@@ -110,7 +110,7 @@ The **route chain** shows the real match order after your policies compile into 
 
 ### Insights: where every byte goes
 
-![Live connections: process, domain, rule and exit per connection](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/connections.png)
+![Live connections: process, domain, rule and exit per connection](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/connections.png)
 
 - **Live connections**: every active connection's process, target domain, matched rule and exit, tallied as proxied / direct / blocked
 - **Traffic ranking**: top talkers by SNI domain or process
@@ -120,24 +120,24 @@ The **route chain** shows the real match order after your policies compile into 
 
 ### Tools: a professional diagnostic suite
 
-![Chain trace: per-hop timing breakdown for a domain](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/chain-trace.png)
+![Chain trace: per-hop timing breakdown for a domain](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/chain-trace.png)
 
 **Chain trace** breaks a domain's full path into hops: inbound → DNS → classifier → policy → exit → target, each timed separately so the slow hop is obvious.
 
-![Unlock test: streaming and AI availability matrix](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/unlock-test.png)
+![Unlock test: streaming and AI availability matrix](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/unlock-test.png)
 
 - **Unlock test**: Netflix / Disney+ / ChatGPT / YouTube / TikTok matrix with real exit regions (unlocked / partial / unavailable)
 - **Leak test**: five-dimension check across exit, DNS, coverage, routing and browser privacy, plus strict WebRTC/STUN blocking and IPv6 egress control
 - **Config check**: 11 validations against the sing-box config about to be generated; fixable items auto-repair
 - **Network diagnostics**: 14 live checks (kernel, proxy port, TUN, DNS…) with a self-healing failover log and exportable report
 
-![Automation: Profiles, network awareness and scheduled tasks](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/automation.png)
+![Automation: Profiles, network awareness and scheduled tasks](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/automation.png)
 
 **Automation** lets AirLane act on its own: Profiles (whole policy + DNS sets, switchable in one click), network-aware triggers (switch Profile when Wi-Fi changes), and scheduled tasks.
 
 ### Settings: system and kernel
 
-![Network settings: TUN mode, system proxy and mixed port](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/settings-network.png)
+![Network settings: TUN mode, system proxy and mixed port](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/settings-network.png)
 
 - **TUN mode**: system-level traffic capture, IPv4/IPv6 dual-stack; once the kernel service is installed TUN stays active without re-elevation
 - **System proxy / mixed port**: HTTP/HTTPS takeover via system proxy; local mixed port defaults to 7890
@@ -147,7 +147,7 @@ The **route chain** shows the real match order after your policies compile into 
 
 > ⚠️ TUN mode needs admin rights and the Wintun driver (a system extension grant on macOS). The first enable installs the kernel service; afterwards it runs permanently without re-elevation.
 
-![Identity mode: user account vs. anonymous mode](https://cdn.jsdelivr.net/gh/mirrortek-uk/airlane-web@main/public/docs-images/welcome/settings-user.png)
+![Identity mode: user account vs. anonymous mode](https://cdn.jsdelivr.net/gh/MirrorGroup/airlane-web@main/public/docs-images/welcome/settings-user.png)
 
 **Identity mode** decides how configs and shared resources sync:
 
