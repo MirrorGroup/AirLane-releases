@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta) · [English](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/en.md) · **Русский** · [فارسی](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fa.md) · [Español](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/es.md) · [Français](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fr.md) · [Português](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/pt.md)
 
-Наглядная маршрутизация трафика, одинаковая на всех шести платформах: видно, по какому маршруту и почему идёт трафик, и это можно изменить.
+**Ваш трафик — ваши правила.** Шесть платформ, одна наглядная система маршрутизации: сразу видно, куда и почему идёт трафик, а изменить маршрут можно в пару кликов.
 
 > **Добро пожаловать в бета-версию.** Мы проверили и опробовали основные функции на всех платформах. Ждём вопросов и предложений: [создайте обращение на GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) или вступайте в нашу [группу в Telegram](https://t.me/airlanecloud).
 

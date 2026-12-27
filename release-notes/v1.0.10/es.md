@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta) · [English](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/en.md) · [Русский](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/ru.md) · [فارسی](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fa.md) · **Español** · [Français](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fr.md) · [Português](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/pt.md)
 
-Enrutamiento visual del tráfico, igual en las seis plataformas: vea por qué ruta va su tráfico y por qué, y cámbiela.
+**Su tráfico, sus reglas.** Seis plataformas, un solo sistema visual de enrutamiento: vea de un vistazo por dónde va su tráfico y por qué, y cámbielo en unos clics.
 
 > **Le damos la bienvenida a la beta.** Hemos probado las funciones principales en todas las plataformas. Agradecemos sus preguntas y sugerencias: [abra una incidencia en GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) o únase a nuestro [grupo de Telegram](https://t.me/airlanecloud).
 
