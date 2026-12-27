@@ -37,9 +37,10 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 - **Automation rules** switch the connection, proxy mode and policy template by Wi-Fi, network type and time (Pro)
 - **Reworked template import**: the policies you preview are the ones you get
 - **More complete cloud backup**: restores nodes, policies, rule sets and templates, including on another platform
+- **Backup password**: encrypt cloud and WebDAV backups with your own password, so not even we can read them. A forgotten password can't be recovered, and for now these backups can only be restored with the new iOS, macOS, Linux and OpenWrt packages
 - **Clearer errors**: the app explains why TUN or the system proxy failed, and network diagnostics give advice per platform
 - **macOS**: the background core service updates itself after an upgrade, with no reboot
-- **More tolerant of imperfect nodes**: a node with an unusual or invalid setting is corrected or skipped on its own, instead of stopping the whole connection (included in the iOS, macOS, Linux and OpenWrt packages)
+- **More tolerant of imperfect nodes**: a node with an unusual or invalid setting is corrected or skipped on its own, instead of stopping the whole connection; Shadowsocks obfuscation plugins (obfs, v2ray-plugin) and Hysteria2 port hopping are supported (included in the iOS, macOS, Linux and OpenWrt packages)
 - Delete your account from inside the app; the core is sing-box 1.14.11
 
 ## Install steps

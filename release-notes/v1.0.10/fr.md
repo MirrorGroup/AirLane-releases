@@ -37,9 +37,10 @@ Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphon
 - **Règles d'automatisation** : changent la connexion, le mode proxy et le modèle de politiques selon le Wi-Fi, le type de réseau et l'heure (Pro)
 - **Import des modèles refait** : les politiques de l'aperçu sont bien celles importées
 - **Sauvegarde cloud plus complète** : restaure les nœuds, politiques, jeux de règles et modèles, y compris sur une autre plateforme
+- **Mot de passe des sauvegardes** : chiffrez les sauvegardes cloud et WebDAV avec votre propre mot de passe, même nous ne pouvons pas les lire. Un mot de passe oublié est irrécupérable et, pour l'instant, ces sauvegardes ne se restaurent qu'avec les nouveaux paquets iOS, macOS, Linux et OpenWrt
 - **Erreurs plus claires** : l'application explique pourquoi TUN ou le proxy système a échoué, et le diagnostic réseau donne des conseils par plateforme
 - **macOS** : le service du noyau en arrière-plan se met à jour tout seul, sans redémarrage
-- **Plus tolérant avec les nœuds imparfaits** : un nœud aux réglages inhabituels ou invalides est corrigé ou ignoré individuellement, sans empêcher toute la connexion de démarrer (inclus dans les paquets iOS, macOS, Linux et OpenWrt)
+- **Plus tolérant avec les nœuds imparfaits** : un nœud aux réglages inhabituels ou invalides est corrigé ou ignoré individuellement, sans empêcher toute la connexion de démarrer ; les plugins d'obfuscation Shadowsocks (obfs, v2ray-plugin) et le saut de ports Hysteria2 sont pris en charge (inclus dans les paquets iOS, macOS, Linux et OpenWrt)
 - Suppression du compte depuis l'application ; le noyau est sing-box 1.14.11
 
 ## Installation

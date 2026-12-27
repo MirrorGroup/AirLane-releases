@@ -37,9 +37,10 @@ Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 - **Reglas de automatización**: cambian la conexión, el modo de proxy y la plantilla de políticas según la Wi-Fi, el tipo de red y la hora (Pro)
 - **Importación de plantillas renovada**: las políticas de la vista previa son las que se importan
 - **Copia en la nube más completa**: restaura nodos, políticas, conjuntos de reglas y plantillas, también en otra plataforma
+- **Contraseña de copias**: cifra las copias en la nube y WebDAV con tu propia contraseña; ni siquiera nosotros podemos leerlas. Si la olvidas no se puede recuperar y, por ahora, estas copias solo se restauran con los nuevos paquetes de iOS, macOS, Linux y OpenWrt
 - **Errores más claros**: la aplicación explica por qué fallaron TUN o el proxy del sistema, y el diagnóstico de red da consejos para cada plataforma
 - **macOS**: el servicio del núcleo en segundo plano se actualiza solo, sin reiniciar
-- **Más tolerante con nodos imperfectos**: un nodo con ajustes inusuales o no válidos se corrige o se omite por separado, sin impedir que se inicie toda la conexión (incluido en los paquetes de iOS, macOS, Linux y OpenWrt)
+- **Más tolerante con nodos imperfectos**: un nodo con ajustes inusuales o no válidos se corrige o se omite por separado, sin impedir que se inicie toda la conexión; se admiten los plugins de ofuscación de Shadowsocks (obfs, v2ray-plugin) y el salto de puertos de Hysteria2 (incluido en los paquetes de iOS, macOS, Linux y OpenWrt)
 - Puede eliminar su cuenta desde la aplicación; el núcleo es sing-box 1.14.11
 
 ## Instalación
