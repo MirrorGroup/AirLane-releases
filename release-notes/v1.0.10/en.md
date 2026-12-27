@@ -39,6 +39,7 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 - **More complete cloud backup**: restores nodes, policies, rule sets and templates, including on another platform
 - **Clearer errors**: the app explains why TUN or the system proxy failed, and network diagnostics give advice per platform
 - **macOS**: the background core service updates itself after an upgrade, with no reboot
+- **More tolerant of imperfect nodes**: a node with an unusual or invalid setting is corrected or skipped on its own, instead of stopping the whole connection (included in the iOS, macOS, Linux and OpenWrt packages)
 - Delete your account from inside the app; the core is sing-box 1.14.11
 
 ## Install steps
