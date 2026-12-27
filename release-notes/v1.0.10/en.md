@@ -41,8 +41,6 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 - **macOS**: the background core service updates itself after an upgrade, with no reboot
 - Delete your account from inside the app; the core is sing-box 1.14.11
 
-The Android package was replaced on December 27 to fix two overlapping rows on the home page. The version is unchanged, so download it again if you already installed 1.0.10.
-
 ## Install steps
 
 - Windows: run `Airlane_1.0.10_x64-setup.exe`; the beta is not code-signed, so click Run anyway if SmartScreen blocks it

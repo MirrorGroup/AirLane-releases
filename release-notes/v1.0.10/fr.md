@@ -41,8 +41,6 @@ Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphon
 - **macOS** : le service du noyau en arrière-plan se met à jour tout seul, sans redémarrage
 - Suppression du compte depuis l'application ; le noyau est sing-box 1.14.11
 
-Le paquet Android a été remplacé le 27 décembre pour corriger deux lignes superposées sur l'écran d'accueil. Le numéro de version ne change pas : si vous avez déjà installé la 1.0.10, téléchargez-la de nouveau.
-
 ## Installation
 
 - Windows : lancez `Airlane_1.0.10_x64-setup.exe` ; la bêta n'est pas signée, cliquez sur « Exécuter quand même » si SmartScreen la bloque

@@ -41,8 +41,6 @@ Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 - **macOS**: el servicio del núcleo en segundo plano se actualiza solo, sin reiniciar
 - Puede eliminar su cuenta desde la aplicación; el núcleo es sing-box 1.14.11
 
-El paquete de Android se sustituyó el 27 de diciembre para corregir dos filas superpuestas en la pantalla de inicio. El número de versión no cambia: si ya instaló la 1.0.10, vuelva a descargarla.
-
 ## Instalación
 
 - Windows: ejecute `Airlane_1.0.10_x64-setup.exe`; la beta no tiene firma de código, así que pulse «Ejecutar de todas formas» si SmartScreen la bloquea
