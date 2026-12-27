@@ -2,7 +2,14 @@
 
 [简体中文](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta) · **English** · [Русский](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/ru.md) · [فارسی](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fa.md) · [Español](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/es.md) · [Français](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/fr.md) · [Português](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.10/pt.md)
 
-**Your traffic. Your call.** Six platforms, one visual routing system: see where your traffic goes and why at a glance, and change it in a few clicks.
+**Meet AirLane, a split-routing proxy client for every platform**: Android, iOS, Windows, macOS, Linux and OpenWrt routers.
+
+Phones, computers and routers usually need different proxy clients, with uneven features and quality, and a tedious setup to repeat on each device. AirLane sets out to fix that: one full-featured client for all platforms, with a consistent experience and cloud-synced configuration.
+
+- **Consistent everywhere**: the same routing features on all six platforms, so learning one means knowing them all
+- **Cloud-synced configuration**: set up one device and back it up to the cloud, then restore it on your other devices with the same account
+- **No config files to write**: import a subscription and start, then pick the route for AI, streaming or games in the interface
+- **Tools built in**: automatic route selection, failover, route tracing, unlock test, leak test and network diagnostics
 
 > **Welcome to the beta.** We have tested and tried out the main features on every platform. Questions and suggestions are welcome: [open an issue on GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) or join our [Telegram group](https://t.me/airlanecloud).
 
