@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md)
 
-**AirLane 是一款可视化的流量调度客户端**：底层由 sing-box 内核驱动，上层把"节点、协议、规则、出口"封装成一套看得见的策略系统 —— 38+ 协议、可视化策略树、决策级链路追踪、自动化 Profile，覆盖 Windows、macOS、iOS 与 Android。
+**AirLane 是一款可视化的流量调度客户端**：底层由 sing-box 内核驱动，上层把"节点、协议、规则、出口"封装成一套看得见的策略系统 —— 38+ 协议、可视化策略树、决策级链路追踪、自动化 Profile，覆盖 Windows、macOS、Linux、OpenWrt、iOS 与 Android。
 
 本仓库是 AirLane 客户端的官方安装包发布仓库（仅 Release 资产，不含源代码）。
 
@@ -11,6 +11,47 @@
 - **在线文档**：https://www.airlane.cloud/docs
 
 ---
+
+## 四个平台，同一套分流
+
+> 界面图为 1.0.10 测试版，节点、流量和地址均为示例数据。
+
+### iOS
+
+![AirLane iOS：首页、代理、策略、洞察与深色模式](images/v1.0.10/ios.png)
+
+- **策略能力不打折**：流分类、流行为、流策略和策略模板都能在手机上查看和修改，不是只有一个开关
+- **看得清去向**：实时流量、各线路占比、域名排行和实时连接
+- **自带排查工具**：链路追踪、泄漏检测、网络诊断、解锁检测
+- **省电可调**：单独的「省电」设置，控制后台刷新和检测频率
+
+iOS 版目前在 TestFlight 内测，不在本页提供下载。
+
+### macOS
+
+![AirLane macOS：首页](images/v1.0.10/macos.png)
+
+- **一屏看完**：当前出口、延迟、抖动、丢包、实时流量，以及一次请求从本机到出口的完整路径
+- **系统代理与 TUN 一键切换**：TUN 只需授权一次；没有真正生效时界面会直接提示
+- **键盘友好**：⌘1 ~ ⌘6 切换页面，⌘K 搜索出口、规则和设置
+- **Intel 与 Apple 芯片通用**，已签名并通过 Apple 公证
+
+### Linux
+
+![AirLane Linux：深色模式首页](images/v1.0.10/linux.png)
+
+- **与 macOS 版同一套界面和分流功能**，不是只有命令行
+- **systemd 服务管理内核**：授权一次即可使用 TUN，升级安装包后服务自动换新
+- 提供 `.deb` 与 `.rpm`，支持 x86_64 和 ARM64
+
+### OpenWrt
+
+![AirLane OpenWrt：电脑与手机浏览器中的控制页](images/v1.0.10/openwrt.png)
+
+- **装在路由器上，全家设备共用**：电视、游戏机等装不了客户端的设备也能分流
+- **完整的可视化策略**：在浏览器里管理，电脑和手机都能打开，无需手写配置
+- **内核异常时回退直连**，不会让全家断网
+- 支持 x86_64、aarch64、armv7，提供 `.ipk` 与 `.apk`
 
 ## AirLane 和普通代理客户端的区别
 
@@ -182,7 +223,7 @@
 <details><summary>不注册账号能用吗？</summary>能。未登录时所有功能在本机运行；需要多设备同步或共享资源时可选择匿名模式（配对码绑定，无需邮箱）或注册用户账号。</details>
 <details><summary>支持哪些代理协议？</summary>38+ 种，包括 Hysteria2、TUIC、VLESS + Reality、Trojan、Shadowsocks-2022、VMess、WireGuard 等 —— 由 sing-box 内核原生支持。</details>
 <details><summary>AirLane 和 Clash / mihomo 客户端有什么区别？</summary>Clash/mihomo 是规则驱动的代理内核，AirLane 在其思路之上提供完整的可视化策略系统：四层流量模型、编译后路由链、命中分析、链路追踪、自动化 Profile，以及 PoolVIP / Mesh 云端资源池。</details>
-<details><summary>支持哪些平台？</summary>Windows、macOS、iOS、Android。界面与功能跨平台一致。</details>
+<details><summary>支持哪些平台？</summary>Windows、macOS、Linux、OpenWrt、iOS、Android。</details>
 <details><summary>我的流量会被记录或上传吗？</summary>不会。连接记录、流量统计仅保存在本机；AirLane 服务器只承载账号、配额与共享资源元数据，不经过你的代理流量。</details>
 
 ## 下一步

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English** · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md)
 
-**AirLane is a visual traffic-orchestration client**: powered by the sing-box kernel, it wraps nodes, protocols, rules and exits into a policy system you can actually see — 38+ protocols, a visual policy tree, decision-level chain tracing and automation Profiles, across Windows, macOS, iOS and Android.
+**AirLane is a visual traffic-orchestration client**: powered by the sing-box kernel, it wraps nodes, protocols, rules and exits into a policy system you can actually see — 38+ protocols, a visual policy tree, decision-level chain tracing and automation Profiles, across Windows, macOS, Linux, OpenWrt, iOS and Android.
 
 This repository is the official distribution channel for AirLane client builds (release assets only — no source code).
 
@@ -11,6 +11,47 @@ This repository is the official distribution channel for AirLane client builds (
 - **Documentation**: https://www.airlane.cloud/en/docs
 
 ---
+
+## Four platforms, one routing model
+
+> Screenshots show the 1.0.10 beta (Chinese interface) with sample nodes, traffic and addresses.
+
+### iOS
+
+![AirLane on iOS: home, exits, policies, insights and dark mode](images/v1.0.10/ios.png)
+
+- **Full policy control**: view and edit flow classes, behaviors, policies and templates on the phone, not just an on/off switch
+- **See where traffic goes**: live traffic, share per route, top domains and live connections
+- **Built-in troubleshooting**: route tracing, leak test, network diagnostics and unlock test
+- **Tunable battery use**: a dedicated power-saving section for background refresh and checks
+
+The iOS app is in TestFlight beta and is not available for download here.
+
+### macOS
+
+![AirLane on macOS: home](images/v1.0.10/macos.png)
+
+- **Everything on one screen**: current exits, latency, jitter, loss, live traffic, and the full path of a request from your Mac to the exit
+- **System proxy or TUN in one click**: TUN asks for authorization once, and the app tells you if it did not take effect
+- **Keyboard friendly**: ⌘1 to ⌘6 switch pages, ⌘K searches exits, rules and settings
+- **Universal build** for Intel and Apple silicon, signed and notarized by Apple
+
+### Linux
+
+![AirLane on Linux: home in dark mode](images/v1.0.10/linux.png)
+
+- **The same interface and routing features as macOS**, not just a command line
+- **Kernel managed by systemd**: authorize once to use TUN; the service restarts on the new version when you upgrade the package
+- `.deb` and `.rpm` for x86_64 and ARM64
+
+### OpenWrt
+
+![AirLane on OpenWrt: control page in desktop and phone browsers](images/v1.0.10/openwrt.png)
+
+- **Runs on the router, covers every device**: including TVs and consoles that cannot install a client
+- **Full visual policies** in the browser, on desktop or phone, with no config files to write
+- **Falls back to a direct connection** if the kernel fails, so the network stays up
+- x86_64, aarch64 and armv7, as `.ipk` and `.apk`
 
 ## AirLane vs. a typical proxy client
 
