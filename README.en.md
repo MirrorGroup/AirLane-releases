@@ -223,7 +223,7 @@ Full walkthrough: [Quick Start](https://www.airlane.cloud/en/docs/quick-start).
 <details><summary>Can I use it without an account?</summary>Yes. Everything runs locally while signed out. For multi-device sync or shared resources, pick anonymous mode (pairing code, no email) or register an account.</details>
 <details><summary>Which proxy protocols are supported?</summary>38+, including Hysteria2, TUIC, VLESS + Reality, Trojan, Shadowsocks-2022, VMess, WireGuard — all natively via the sing-box kernel.</details>
 <details><summary>How is AirLane different from Clash / mihomo clients?</summary>Clash/mihomo are rule-driven proxy kernels. AirLane adds a full visual policy system on top: a four-layer traffic model, the compiled route chain, hit analytics, chain tracing, automation Profiles, plus PoolVIP / Mesh cloud resources.</details>
-<details><summary>Which platforms are supported?</summary>Windows, macOS, iOS and Android, with a consistent UI.</details>
+<details><summary>Which platforms are supported?</summary>Windows, macOS, Linux, OpenWrt, iOS and Android.</details>
 <details><summary>Is my traffic logged or uploaded?</summary>No. Connection records and traffic stats stay on the device. AirLane servers only carry account, quota and shared-resource metadata — never your proxied traffic.</details>
 
 ## Next steps
