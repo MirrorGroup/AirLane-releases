@@ -1,0 +1,74 @@
+# Airlane v1.0.12 Beta
+
+[简体中文](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta) · [English](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.12/en.md) · [Русский](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.12/ru.md) · [فارسی](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.12/fa.md) · [Español](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.12/es.md) · **Français** · [Português](https://github.com/MirrorGroup/AirLane-releases/blob/main/release-notes/v1.0.12/pt.md)
+
+**Découvrez AirLane, un client proxy à routage sélectif pour toutes les plateformes** : Android, iOS, Windows, macOS, Linux et routeurs OpenWrt.
+
+Téléphone, ordinateur et routeur demandent souvent des clients proxy différents, aux fonctions et à la qualité inégales, avec une configuration fastidieuse à refaire sur chaque appareil. AirLane veut régler ce problème : un seul client complet pour toutes les plateformes, une expérience cohérente et une configuration synchronisée dans le cloud.
+
+- **Identique partout** : les mêmes fonctions de routage sur les six plateformes ; en apprendre une, c'est les connaître toutes
+- **Configuration synchronisée dans le cloud** : configurez un appareil, sauvegardez dans le cloud, puis restaurez sur les autres avec le même compte
+- **Aucun fichier de configuration à écrire** : importez un abonnement, puis choisissez dans l'interface la route pour l'IA, le streaming ou les jeux
+- **Outils intégrés** : choix automatique de la route, bascule en cas de panne, traçage de route, test de déblocage, test de fuite et diagnostic réseau
+
+> **AirLane 1.0.12 Beta est disponible.** Les abonnements acceptent davantage de protocoles et vous pouvez choisir une région pour chaque stratégie. macOS, Linux et OpenWrt sont à jour ; la 1.0.12 pour Windows et Android suivra, le tableau indique donc encore la 1.0.11. Vos questions et suggestions sont les bienvenues : [ouvrez un ticket sur GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) ou rejoignez notre [groupe Telegram](https://t.me/airlanecloud).
+
+Site officiel : [airlane.cloud](https://www.airlane.cloud/en) · Page de téléchargement officielle : [airlane.cloud/download](https://www.airlane.cloud/en/download)
+
+## Téléchargement
+
+| Plateforme | Fichier |
+| --- | --- |
+| Windows 10/11 (64-bit), 1.0.11 | [.exe (recommandé)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
+| macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_universal.dmg) |
+| Android 8.0+ (64-bit), 1.0.11 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
+| Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_arm64.deb) |
+| Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.aarch64.rpm) |
+| OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.ipk) |
+| OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.apk) |
+| iPhone / iPad | En bêta sur TestFlight, pas encore publique |
+
+Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphones Android.
+
+## Nouveautés depuis la 1.0.11
+
+### Import d'abonnements
+
+- **Prise en charge d'AnyTLS** : import depuis les liens, Base64, Clash, sing-box et Surge
+- **Davantage de protocoles** : WireGuard, Snell (v4 / v5 / v6), SSH, proxy HTTPS, Shadowsocks + ShadowTLS, et Tailscale depuis les abonnements sing-box
+- **Noms d'utilisateur conservés** : les nœuds HTTP, SOCKS5 et similaires avec compte des abonnements Clash et sing-box sont importés en entier
+- **Nœuds ignorés expliqués** : vous voyez combien de nœuds incompatibles ou incomplets ont été ignorés, et leur protocole
+- **Noms de nœuds plus clairs** : les abonnements sing-box affichent le nom du fournisseur au lieu de « adresse:port »
+
+### Stratégies et sorties
+
+- **Une région par stratégie** : choisissez Hong Kong, le Japon, les États-Unis et d'autres groupes de sortie sur la page des proxys, sans modifier la stratégie
+- **Liste des sorties plus claire** : seuls les groupes réellement utilisés sont affichés ; le « nœud par défaut » est masqué et le mode global affiche la « sortie globale »
+
+### Corrections
+
+- La stratégie de repli ignorait son groupe de sortie, et le trafic sans règle gardait l'ancienne sortie
+- Sur téléphone, les interrupteurs Fake-IP et DNS national/étranger ne réagissaient pas (corrigé sur iPhone ; sur Android avec le paquet 1.0.12)
+
+Les changements de la 1.0.11 sont sur la [page de la version précédente](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.11-beta).
+
+## Installation
+
+- Windows : lancez `Airlane_1.0.11_x64-setup.exe` ; l'installateur n'est pas signé, cliquez sur « Exécuter quand même » si SmartScreen le bloque
+- macOS : ouvrez le DMG et glissez Airlane dans Applications
+- Ubuntu / Debian : `sudo apt install ./Airlane_1.0.12_amd64.deb`
+- Fedora : `sudo dnf install ./Airlane-1.0.12-1.x86_64.rpm`
+- OpenWrt : copiez d'abord le fichier dans `/tmp` ; `uname -m` indique le processeur
+  - 22.03 – 24.10 : `opkg update && opkg install /tmp/airlane_1.0.12_openwrt_x86_64.ipk`
+  - 25.12+ : `apk update && apk add --allow-untrusted /tmp/airlane_1.0.12_openwrt_x86_64.apk`
+  - puis ouvrez Services → AirLane dans LuCI
+- Android : téléchargez et installez le `.apk` ; si la signature ne correspond pas à la version installée, désinstallez-la d'abord
+
+## Limites connues
+
+- La version Windows n'est pas signée et l'APK Android utilise un certificat de débogage
+- L'installation du `.rpm` ARM n'a pas été testée ; les versions OpenWrt aarch64 et armv7 n'ont été démarrées qu'en émulation, pas sur de vrais routeurs
+- OpenWrt : si le noyau plante, le réseau local repasse en connexion directe et le proxy ne se reconnecte pas tout seul
+- Le bouton de nettoyage des classes de trafic inutilisées, dans les analyses, peut supprimer des classes personnelles à plusieurs conditions encore utilisées ; évitez-le jusqu'à la correction
+
+Les captures d'écran et les sommes SHA-256 sont sur la [page de la version](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).
