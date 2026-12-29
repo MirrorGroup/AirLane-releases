@@ -32,9 +32,9 @@ Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphon
 
 ## Nouveautés depuis la 1.0.11
 
-### Mise à jour du 30 décembre (macOS, OpenWrt)
+### Mise à jour du 30 décembre (macOS, Linux, OpenWrt)
 
-Les paquets de ces deux plateformes ont été recompilés et restent en version 1.0.12. Ceux de Linux, de Windows et d'Android n'incluent pas encore ces changements.
+Les paquets de ces trois plateformes ont été recompilés et restent en version 1.0.12. Ceux de Windows et d'Android n'incluent pas encore ces changements.
 
 - **L'IPv6 peut être bloqué, et l'est par défaut** : votre adresse IPv6 réelle ne contourne pas le proxy et les nœuds sans IPv6 ne posent pas de problème. Réglable dans Réglages → Réseau. Après la mise à jour, l'IPv6 est bloqué sauf si vous aviez choisi de le capter
 - **Les ports occupés sont remplacés automatiquement** : si un autre programme utilise 7890, 9090 ou un autre port nécessaire, AirLane en prend un libre et vous prévient. Le port de l'API du noyau est désormais modifiable dans les réglages
@@ -42,7 +42,7 @@ Les paquets de ces deux plateformes ont été recompilés et restent en version 
 - **Compteurs de correspondances plus précis** : chaque stratégie compte les siennes par jour ; le bouton de nettoyage ne supprime plus les classes à plusieurs conditions encore utilisées et demande confirmation
 - **OpenWrt** : les réglages DNS laissés par un autre plugin de proxy n'empêchent plus la résolution des noms
 
-**Si vous avez déjà la 1.0.12**, aucune notification n'apparaîtra : téléchargez et réinstallez. Sur macOS, remplacez l'app ; sur OpenWrt, les étapes ci-dessous la mettent à jour.
+**Si vous avez déjà la 1.0.12**, aucune notification n'apparaîtra : téléchargez et réinstallez. Sur macOS, remplacez l'app ; sur OpenWrt, les étapes ci-dessous la mettent à jour ; sur Ubuntu / Debian, utilisez `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, sur Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. L'installation et la connexion de ces paquets Linux n'ont pas été testées ; signalez tout problème.
 
 ### Import d'abonnements
 
@@ -81,6 +81,6 @@ Les changements de la 1.0.11 sont sur la [page de la version précédente](https
 - La version Windows n'est pas signée et l'APK Android utilise un certificat de débogage
 - L'installation du `.rpm` ARM n'a pas été testée ; les versions OpenWrt aarch64 et armv7 n'ont été démarrées qu'en émulation, pas sur de vrais routeurs
 - OpenWrt : si le noyau plante, le réseau local repasse en connexion directe et le proxy ne se reconnecte pas tout seul
-- Linux et Windows : le bouton de nettoyage des classes de trafic inutilisées, dans les analyses, peut supprimer des classes personnelles à plusieurs conditions encore utilisées ; évitez-le jusqu'à la correction
+- Windows : le bouton de nettoyage des classes de trafic inutilisées, dans les analyses, peut supprimer des classes personnelles à plusieurs conditions encore utilisées ; évitez-le jusqu'à la correction
 
 Les captures d'écran et les sommes SHA-256 sont sur la [page de la version](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).

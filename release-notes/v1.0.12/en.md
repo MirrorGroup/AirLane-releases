@@ -32,9 +32,9 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 
 ## What's new since 1.0.11
 
-### December 30 update (macOS, OpenWrt)
+### December 30 update (macOS, Linux, OpenWrt)
 
-The packages for these two platforms were rebuilt and are still numbered 1.0.12. The Linux, Windows and Android packages do not include these changes yet.
+The packages for these three platforms were rebuilt and are still numbered 1.0.12. The Windows and Android packages do not include these changes yet.
 
 - **IPv6 can be blocked, and is by default**: your real IPv6 address cannot bypass the proxy, and nodes without IPv6 are not a problem. Change it in Settings → Network. After upgrading, IPv6 is blocked unless you had chosen to capture it
 - **Busy ports are replaced automatically**: if another program is using 7890, 9090 or a similar port, AirLane switches to a free one and tells you instead of failing to connect. The core API port can now be changed in Settings
@@ -42,7 +42,7 @@ The packages for these two platforms were rebuilt and are still numbered 1.0.12.
 - **More accurate hit counts**: each policy counts its own hits per day; the clean-up button no longer deletes classes with several conditions that are still in use, and asks before deleting
 - **OpenWrt**: DNS settings left behind by another proxy plugin no longer break name resolution
 
-**If you already have 1.0.12**, you will not see an update prompt; download and install again. On macOS, replace the app; on OpenWrt, the steps below upgrade it.
+**If you already have 1.0.12**, you will not see an update prompt; download and install again. On macOS, replace the app; on OpenWrt, the steps below upgrade it; on Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, on Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. These Linux packages have not been install- or connection-tested; please report any problems.
 
 ### Subscription import
 
@@ -81,6 +81,6 @@ For the 1.0.11 changes, see the [previous release](https://github.com/MirrorGrou
 - The Windows build is not code-signed and the Android APK uses a debug certificate
 - The ARM `.rpm` has not been install-tested; the aarch64 and armv7 OpenWrt builds were only start-tested under emulation, not on real routers
 - OpenWrt: if the kernel crashes, the LAN falls back to a direct connection and the proxy does not reconnect by itself
-- Linux and Windows: the clean-up button for unused traffic classes in Insights may delete custom classes with several conditions that are still in use; please avoid it until this is fixed
+- Windows: the clean-up button for unused traffic classes in Insights may delete custom classes with several conditions that are still in use; please avoid it until this is fixed
 
 Screenshots and SHA-256 checksums are on the [release page](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).
