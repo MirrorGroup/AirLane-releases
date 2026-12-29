@@ -13,7 +13,7 @@
 - **بدون نوشتن فایل پیکربندی**: اشتراک را وارد کنید و مسیر هوش مصنوعی، پخش آنلاین یا بازی را در رابط برنامه انتخاب کنید
 - **ابزارهای داخلی**: انتخاب خودکار مسیر، جایگزینی هنگام خرابی، ردیابی مسیر، آزمون دسترسی به سرویس‌ها، آزمون نشت و عیب‌یابی شبکه
 
-> **به نسخهٔ آزمایشی خوش آمدید.** قابلیت‌های اصلی را در همهٔ پلتفرم‌ها آزمایش و امتحان کرده‌ایم. منتظر پرسش‌ها و پیشنهادهای شما هستیم: [در GitHub یک issue ثبت کنید](https://github.com/MirrorGroup/AirLane-releases/issues) یا به [گروه تلگرام](https://t.me/airlanecloud) ما بپیوندید.
+> **نسخهٔ AirLane 1.0.11 Beta رسماً منتشر شد** و همهٔ پلتفرم‌ها روی یک نسخه‌اند. اگر پیش‌تر 1.0.11 را نصب کرده‌اید، لطفاً دوباره دانلود و نصب کنید؛ شمارهٔ نسخه یکی است و برنامه اعلان به‌روزرسانی نمی‌دهد. قابلیت‌های اصلی را در همهٔ پلتفرم‌ها آزمایش و امتحان کرده‌ایم. منتظر پرسش‌ها و پیشنهادهای شما هستیم: [در GitHub یک issue ثبت کنید](https://github.com/MirrorGroup/AirLane-releases/issues) یا به [گروه تلگرام](https://t.me/airlanecloud) ما بپیوندید.
 
 وب‌سایت رسمی: [airlane.cloud](https://www.airlane.cloud/en) · صفحهٔ رسمی دانلود: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -23,9 +23,9 @@
 
 | پلتفرم | فایل |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.10 | [.exe (پیشنهادی)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (پیشنهادی)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.10 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/airlane_1.0.10_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.ipk) |
@@ -33,8 +33,6 @@
 | iPhone / iPad | در مرحلهٔ آزمایشی TestFlight، هنوز عمومی نیست |
 
 <div dir="rtl">
-
-نسخهٔ Windows و Android فعلاً 1.0.10 است.
 
 فایل‌های `‎.apk` مربوط به OpenWrt برای روتر هستند، نه گوشی اندروید.
 
@@ -45,7 +43,7 @@
 - **رابط تازهٔ دسکتاپ**: چیدمان، قلم و کارت‌ها بازطراحی شده‌اند؛ در macOS برای نخستین بار و در Linux و OpenWrt بهبودیافته
 - **تغییر سریع از صفحهٔ اصلی**: حالت قوانین، سراسری یا مستقیم، پروکسی سیستم و TUN بی‌درنگ و بدون اتصال دوباره اعمال می‌شوند
 - **ظاهر دلخواه**: رنگ‌های پوسته و رنگ سفارشی، چهار سبک رنگ (ملایم، محیطی، زنده، تک‌رنگ) و حالت سیاه خالص برای نمایشگر OLED
-- **راهنمای نخستین اجرا**: توضیح دسته‌بندی و مسیر ترافیک، سپس افزودن اشتراک یا بازیابی پشتیبان
+- **راهنمای خوشامدگویی**: پس از نصب هر نسخهٔ تازه یک بار نمایش داده می‌شود و دسته‌بندی و مسیر ترافیک را توضیح می‌دهد؛ در نخستین استفاده برای افزودن اشتراک یا بازیابی پشتیبان هم کمک می‌کند
 - **رنگ تأخیر قابل تنظیم**: خودتان مشخص کنید چه مقداری سبز، زرد یا قرمز باشد
 
 ### داده‌های صفحهٔ اصلی
@@ -54,6 +52,7 @@
 - **ترافیک پس از بسته شدن اتصال از بین نمی‌رود** و در اجرای طولانی به‌روز می‌ماند؛ سقف 200 اتصال فعال برداشته شد
 - **حالت مستقیم** نشانی عمومی، موقعیت، ارائه‌دهنده و نشانی کارت‌های شبکه را نشان می‌دهد
 - **حالت سراسری** گره فعلی، نشانی عمومی، تأخیر و ترافیک را نشان می‌دهد؛ برای تعویض روی گره بزنید
+- **نشانی شما ابتدا به‌صورت IPv4 نمایش داده می‌شود**، نه رشتهٔ بلند IPv6؛ در شبکه‌های فقط IPv6 همچنان IPv6 دیده می‌شود
 
 ### اشتراک‌ها و خروجی‌ها
 
@@ -71,6 +70,7 @@
 
 ### ابزارها و تحلیل
 
+- **صفحهٔ تازهٔ ابزارها**: 13 ابزار در سه کارت (مسیریابی، بررسی، پیکربندی)، هرکدام با نماد و توضیح کوتاه؛ جابه‌جایی میان ابزارهای یک گروه بدون بازگشت
 - اسنپ‌شات، اشتراک‌گذاری و خروجی گرفتن، زنجیرهٔ مسیر، شبیه‌سازی تطبیق و مسیر ارسال در ابزارها، و تحلیل برخوردها در بخش تحلیل قرار گرفت
 - زبانه‌های سیاست و پروکسی به ترتیب استفاده چیده شدند
 
@@ -87,7 +87,7 @@
 
 ## نصب
 
-- Windows: فایل `Airlane_1.0.10_x64-setup.exe` را اجرا کنید؛ نسخهٔ آزمایشی امضای دیجیتال ندارد، پس در پنجرهٔ SmartScreen گزینهٔ Run anyway را بزنید
+- Windows: فایل `Airlane_1.0.11_x64-setup.exe` را اجرا کنید؛ فایل نصب امضای دیجیتال ندارد، پس در پنجرهٔ SmartScreen گزینهٔ Run anyway را بزنید
 - macOS: فایل DMG را باز کنید و Airlane را به پوشهٔ Applications بکشید
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.11_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.11-1.x86_64.rpm`

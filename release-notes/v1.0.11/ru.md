@@ -11,7 +11,7 @@
 - **Без ручных конфигов**: импортируйте подписку и выбирайте в интерфейсе маршрут для ИИ-сервисов, стриминга и игр
 - **Инструменты уже внутри**: автовыбор маршрута, переключение при сбоях, трассировка маршрута, проверка доступности сервисов, проверка утечек и диагностика сети
 
-> **Добро пожаловать в бета-версию.** Мы проверили и опробовали основные функции на всех платформах. Ждём вопросов и предложений: [создайте обращение на GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) или вступайте в нашу [группу в Telegram](https://t.me/airlanecloud).
+> **Официально вышла AirLane 1.0.11 Beta**: все платформы на одной версии. Если вы уже ставили 1.0.11, скачайте и установите её заново: номер версии тот же, и приложение не предложит обновление. Мы проверили и опробовали основные функции на всех платформах. Ждём вопросов и предложений: [создайте обращение на GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) или вступайте в нашу [группу в Telegram](https://t.me/airlanecloud).
 
 Официальный сайт: [airlane.cloud](https://www.airlane.cloud/en) · Официальная страница загрузки: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -19,16 +19,14 @@
 
 | Платформа | Файл |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.10 | [.exe (рекомендуется)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (рекомендуется)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.10 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/airlane_1.0.10_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.apk) |
 | iPhone / iPad | Бета-тест в TestFlight, пока не в открытом доступе |
-
-Для Windows и Android пока доступна версия 1.0.10.
 
 Файлы `.apk` для OpenWrt предназначены для роутеров, а не для телефонов Android.
 
@@ -39,7 +37,7 @@
 - **Новый интерфейс для компьютера**: переработаны компоновка, шрифты и карточки. На macOS он появился впервые, на Linux и OpenWrt доработан
 - **Переключение прямо на главной**: режим правил, глобальный или прямой, системный прокси и TUN применяются сразу, без переподключения
 - **Настройка внешнего вида**: цвета темы и свой цвет, четыре стиля (мягкий, фоновый, яркий, монохромный) и чисто чёрный режим для OLED
-- **Подсказки при первом запуске**: как трафик делится и куда идёт, затем добавление подписки или восстановление копии
+- **Приветственное руководство**: показывается один раз после установки каждой новой версии и объясняет, как трафик делится и куда идёт; при первом запуске также помогает добавить подписку или восстановить копию
 - **Настраиваемые цвета задержки**: вы решаете, что считать зелёным, жёлтым и красным
 
 ### Данные на главной
@@ -48,6 +46,7 @@
 - **Трафик не пропадает после закрытия соединения** и обновляется при долгой работе; число активных соединений больше не ограничено 200
 - **Прямой режим** показывает внешний адрес, местоположение, провайдера и адреса локальных интерфейсов
 - **Глобальный режим** показывает текущий узел, внешний адрес, задержку и трафик; узел меняется нажатием
+- **Ваш адрес сначала показывается как IPv4**, а не длинной строкой IPv6; в сетях только с IPv6 по-прежнему виден IPv6
 
 ### Подписки и выходы
 
@@ -65,6 +64,7 @@
 
 ### Инструменты и аналитика
 
+- **Новая страница «Инструменты»**: 13 инструментов в трёх карточках (маршрутизация, проверки, конфигурация), у каждого значок и краткое описание; между инструментами одной группы можно переключаться сразу
 - Снимки, обмен и экспорт, цепочка маршрутов, симуляция совпадений и путь трафика — в «Инструментах», анализ срабатываний — в «Аналитике»
 - Вкладки политик и прокси расположены в порядке использования
 
@@ -81,7 +81,7 @@
 
 ## Установка
 
-- Windows: запустите `Airlane_1.0.10_x64-setup.exe`; бета-версия не имеет цифровой подписи, поэтому в окне SmartScreen выберите «Выполнить в любом случае»
+- Windows: запустите `Airlane_1.0.11_x64-setup.exe`; установщик не имеет цифровой подписи, поэтому в окне SmartScreen выберите «Выполнить в любом случае»
 - macOS: откройте DMG и перетащите Airlane в «Программы»
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.11_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.11-1.x86_64.rpm`

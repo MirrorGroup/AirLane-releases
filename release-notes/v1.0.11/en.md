@@ -11,7 +11,7 @@ Phones, computers and routers usually need different proxy clients, with uneven 
 - **No config files to write**: import a subscription and start, then pick the route for AI, streaming or games in the interface
 - **Tools built in**: automatic route selection, failover, route tracing, unlock test, leak test and network diagnostics
 
-> **Welcome to the beta.** We have tested and tried out the main features on every platform. Questions and suggestions are welcome: [open an issue on GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) or join our [Telegram group](https://t.me/airlanecloud).
+> **AirLane 1.0.11 Beta is officially out**, with every platform on the same version. If you installed 1.0.11 earlier, please download and install it again: the version number is the same, so the app will not prompt you. We have tested and tried out the main features on every platform. Questions and suggestions are welcome: [open an issue on GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) or join our [Telegram group](https://t.me/airlanecloud).
 
 Official website: [airlane.cloud](https://www.airlane.cloud/en) · Official download page: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -19,16 +19,14 @@ Official website: [airlane.cloud](https://www.airlane.cloud/en) · Official down
 
 | Platform | File |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.10 | [.exe (recommended)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (recommended)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.10 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/airlane_1.0.10_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.apk) |
 | iPhone / iPad | In TestFlight beta, not public yet |
-
-Windows and Android are still on 1.0.10 for now.
 
 The OpenWrt `.apk` files are for routers, not Android phones.
 
@@ -39,7 +37,7 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 - **New desktop interface**: redesigned layout, type and cards. It is new on macOS and further refined on Linux and OpenWrt
 - **Switch from the home page**: rule / global / direct mode, system proxy and TUN take effect at once, with no reconnect
 - **Make it yours**: theme colors or a custom color, four color styles (soft, ambient, vivid, mono) and a pure black mode for OLED screens
-- **First-run guide**: explains how traffic is classified and routed, then helps you add a subscription or restore a backup
+- **Welcome guide**: shown once after you install each new version, explaining how traffic is classified and routed; on first use it also helps you add a subscription or restore a backup
 - **Adjustable latency colors**: choose which values count as green, yellow and red
 
 ### Home page data
@@ -48,6 +46,7 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 - **Traffic stays counted after a connection closes** and keeps updating over long sessions; active connections are no longer capped at 200
 - **Direct mode** shows your public address, location, ISP and local interface addresses
 - **Global mode** shows the current node, public address, latency and traffic; click a node to switch
+- **Your own address is shown as IPv4 first** instead of a long IPv6 string; IPv6-only networks still show IPv6
 
 ### Subscriptions and exits
 
@@ -65,6 +64,7 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 
 ### Tools and Insights
 
+- **Redesigned Tools page**: 13 tools in three cards (routing, checks, configuration), each with an icon and a short description; switch between tools of the same group without going back
 - Snapshots, sharing and export, route chain, match simulation and route path are now in Tools; hit analysis is in Insights
 - Tabs on the Policies and Proxies pages follow the order you use them
 
@@ -81,7 +81,7 @@ For the 1.0.10 changes, see the [previous release](https://github.com/MirrorGrou
 
 ## Install steps
 
-- Windows: run `Airlane_1.0.10_x64-setup.exe`; the beta is not code-signed, so click Run anyway if SmartScreen blocks it
+- Windows: run `Airlane_1.0.11_x64-setup.exe`; the installer is not code-signed, so click Run anyway if SmartScreen blocks it
 - macOS: open the DMG and drag Airlane into Applications
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.11_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.11-1.x86_64.rpm`
@@ -89,7 +89,7 @@ For the 1.0.10 changes, see the [previous release](https://github.com/MirrorGrou
   - 22.03 to 24.10: `opkg update && opkg install /tmp/airlane_1.0.11_openwrt_x86_64.ipk`
   - 25.12+: `apk update && apk add --allow-untrusted /tmp/airlane_1.0.11_openwrt_x86_64.apk`
   - then open it from Services → AirLane in LuCI
-- Android: download the `.apk` and install; it is signed with a debug certificate for the beta — uninstall the old build first if the signature does not match
+- Android: download the `.apk` and install; it is signed with a debug certificate — uninstall the old build first if the signature does not match
 
 ## Known limitations
 

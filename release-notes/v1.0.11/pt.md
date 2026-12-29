@@ -11,7 +11,7 @@ Celular, computador e roteador costumam exigir clientes proxy diferentes, com fu
 - **Sem escrever arquivos de configuração**: importe uma assinatura e escolha na interface a rota para IA, streaming ou jogos
 - **Ferramentas incluídas**: seleção automática de rota, failover, rastreamento de rota, teste de desbloqueio, teste de vazamento e diagnóstico de rede
 
-> **Boas-vindas à versão beta.** Testamos e experimentamos as funções principais em todas as plataformas. Perguntas e sugestões são bem-vindas: [abra uma issue no GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) ou entre no nosso [grupo no Telegram](https://t.me/airlanecloud).
+> **O AirLane 1.0.11 Beta foi lançado oficialmente**, com todas as plataformas na mesma versão. Se você já tinha instalado a 1.0.11, baixe e instale de novo: o número da versão é o mesmo e o aplicativo não vai avisar. Testamos e experimentamos as funções principais em todas as plataformas. Perguntas e sugestões são bem-vindas: [abra uma issue no GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) ou entre no nosso [grupo no Telegram](https://t.me/airlanecloud).
 
 Site oficial: [airlane.cloud](https://www.airlane.cloud/en) · Página oficial de download: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -19,16 +19,14 @@ Site oficial: [airlane.cloud](https://www.airlane.cloud/en) · Página oficial d
 
 | Plataforma | Arquivo |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.10 | [.exe (recomendado)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/Airlane_1.0.10_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (recomendado)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.10 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.10-beta/airlane_1.0.10_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane-1.0.11-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_openwrt_armv7.apk) |
 | iPhone / iPad | Em beta no TestFlight, ainda não é pública |
-
-Windows e Android continuam na 1.0.10 por enquanto.
 
 Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 
@@ -39,7 +37,7 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 - **Nova interface para desktop**: layout, tipografia e cartões redesenhados. Chega ao macOS e melhora no Linux e no OpenWrt
 - **Mudanças direto do início**: modo de regras, global ou direto, proxy do sistema e TUN valem na hora, sem reconectar
 - **Aparência do seu jeito**: cores de tema ou uma cor própria, quatro estilos (suave, ambiente, vivo, mono) e modo preto puro para OLED
-- **Guia de primeiro uso**: explica como o tráfego é classificado e encaminhado e ajuda a adicionar uma assinatura ou restaurar um backup
+- **Guia de boas-vindas**: aparece uma vez após instalar cada nova versão e explica como o tráfego é classificado e encaminhado; no primeiro uso também ajuda a adicionar uma assinatura ou restaurar um backup
 - **Cores de latência ajustáveis**: você define o que é verde, amarelo e vermelho
 
 ### Dados da página inicial
@@ -48,6 +46,7 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 - **O tráfego continua contado após a conexão fechar** e segue atualizando em sessões longas; conexões ativas não param mais em 200
 - **O modo direto** mostra IP público, local, provedor e endereços locais
 - **O modo global** mostra o nó atual, IP público, latência e tráfego; clique em um nó para trocar
+- **Seu endereço aparece primeiro como IPv4**, e não como uma longa sequência IPv6; redes somente IPv6 continuam mostrando IPv6
 
 ### Assinaturas e saídas
 
@@ -65,6 +64,7 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 
 ### Ferramentas e análises
 
+- **Página Ferramentas redesenhada**: 13 ferramentas em três cartões (roteamento, testes, configuração), cada uma com ícone e breve descrição; troque entre as do mesmo grupo sem voltar
 - Instantâneos, compartilhamento e exportação, cadeia de rotas, simulação e caminho de encaminhamento ficam em Ferramentas; a análise de acertos, em Análises
 - As abas de Políticas e Proxies seguem a ordem de uso
 
@@ -81,7 +81,7 @@ As mudanças da 1.0.10 estão na [versão anterior](https://github.com/MirrorGro
 
 ## Instalação
 
-- Windows: execute `Airlane_1.0.10_x64-setup.exe`; a beta não tem assinatura de código, então clique em "Executar assim mesmo" se o SmartScreen bloquear
+- Windows: execute `Airlane_1.0.11_x64-setup.exe`; o instalador não tem assinatura de código, então clique em "Executar assim mesmo" se o SmartScreen bloquear
 - macOS: abra o DMG e arraste o Airlane para Aplicativos
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.11_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.11-1.x86_64.rpm`
