@@ -29,7 +29,7 @@ The iOS app is in TestFlight beta and is not available for download here.
 
 ### macOS
 
-![AirLane on macOS: home](images/v1.0.10/macos.png)
+![AirLane on macOS: home](images/v1.0.11/macos.png)
 
 - **Everything on one screen**: current exits, latency, jitter, loss, live traffic, and the full path of a request from your Mac to the exit
 - **System proxy or TUN in one click**: TUN asks for authorization once, and the app tells you if it did not take effect
