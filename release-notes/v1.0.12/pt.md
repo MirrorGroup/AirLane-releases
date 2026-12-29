@@ -32,6 +32,18 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 
 ## Novidades em relação à 1.0.11
 
+### Atualização de 30 de dezembro (macOS, OpenWrt)
+
+Os pacotes dessas duas plataformas foram recompilados e continuam na versão 1.0.12. Os de Linux, Windows e Android ainda não incluem estas mudanças.
+
+- **O IPv6 pode ser bloqueado, e vem bloqueado por padrão**: seu endereço IPv6 real não contorna o proxy e nós sem IPv6 não atrapalham. Altere em Configurações → Rede. Após atualizar, o IPv6 fica bloqueado, a menos que você tenha escolhido capturá-lo
+- **Portas ocupadas são trocadas automaticamente**: se outro programa usar 7890, 9090 ou outra porta necessária, o AirLane escolhe uma livre e avisa. A porta da API do núcleo agora pode ser alterada nas configurações
+- **Tráfego diário mais preciso**: o cálculo usa os totais do núcleo, e conexões muito curtas não se perdem
+- **Contagem de correspondências mais precisa**: cada política conta as suas por dia; o botão de limpeza não apaga mais classes com várias condições em uso e pede confirmação
+- **OpenWrt**: configurações de DNS deixadas por outro plugin de proxy não impedem mais a resolução de nomes
+
+**Se você já tem a 1.0.12**, não verá aviso de atualização: baixe e instale de novo. No macOS, substitua o app; no OpenWrt, os passos abaixo fazem a atualização.
+
 ### Importação de assinaturas
 
 - **Suporte a AnyTLS**: importe de links, Base64, Clash, sing-box e Surge
@@ -69,6 +81,6 @@ As mudanças da 1.0.11 estão na [versão anterior](https://github.com/MirrorGro
 - A versão para Windows não tem assinatura de código e o APK do Android usa um certificado de depuração
 - A instalação do `.rpm` para ARM não foi testada; as versões aarch64 e armv7 do OpenWrt só foram iniciadas em emulação, não em roteadores reais
 - OpenWrt: se o núcleo falhar, a rede local volta à conexão direta e o proxy não se reconecta sozinho
-- O botão de limpar classes de tráfego sem uso, nas análises, pode apagar classes próprias com várias condições ainda em uso; evite-o até a correção
+- Linux e Windows: o botão de limpar classes de tráfego sem uso, nas análises, pode apagar classes próprias com várias condições ainda em uso; evite-o até a correção
 
 As capturas de tela e os hashes SHA-256 estão na [página da versão](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).
