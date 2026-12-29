@@ -11,7 +11,7 @@ Celular, computador e roteador costumam exigir clientes proxy diferentes, com fu
 - **Sem escrever arquivos de configuração**: importe uma assinatura e escolha na interface a rota para IA, streaming ou jogos
 - **Ferramentas incluídas**: seleção automática de rota, failover, rastreamento de rota, teste de desbloqueio, teste de vazamento e diagnóstico de rede
 
-> **O AirLane 1.0.12 Beta está disponível.** As assinaturas aceitam mais protocolos e você pode escolher uma região para cada política. macOS, Linux e OpenWrt estão atualizados; a 1.0.12 para Windows e Android virá depois, por isso a tabela ainda mostra a 1.0.11. Perguntas e sugestões são bem-vindas: [abra uma issue no GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) ou entre no nosso [grupo no Telegram](https://t.me/airlanecloud).
+> **O AirLane 1.0.12 Beta está disponível.** As assinaturas aceitam mais protocolos e você pode escolher uma região para cada política. macOS, Linux, OpenWrt, Windows e Android estão todos atualizados. Perguntas e sugestões são bem-vindas: [abra uma issue no GitHub](https://github.com/MirrorGroup/AirLane-releases/issues) ou entre no nosso [grupo no Telegram](https://t.me/airlanecloud).
 
 Site oficial: [airlane.cloud](https://www.airlane.cloud/en) · Página oficial de download: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -19,9 +19,9 @@ Site oficial: [airlane.cloud](https://www.airlane.cloud/en) · Página oficial d
 
 | Plataforma | Arquivo |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.11 | [.exe (recomendado)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (recomendado)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.11 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.ipk) |
@@ -48,13 +48,13 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 ### Correções
 
 - A política de reserva ignorava o grupo de saída, e o tráfego sem regra continuava pela saída anterior
-- No celular, as chaves de Fake-IP e DNS nacional/estrangeiro não respondiam (corrigido no iPhone; no Android, com o pacote 1.0.12)
+- No celular, as chaves de Fake-IP e DNS nacional/estrangeiro não respondiam
 
 As mudanças da 1.0.11 estão na [versão anterior](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.11-beta).
 
 ## Instalação
 
-- Windows: execute `Airlane_1.0.11_x64-setup.exe`; o instalador não tem assinatura de código, então clique em "Executar assim mesmo" se o SmartScreen bloquear
+- Windows: execute `Airlane_1.0.12_x64-setup.exe`; o instalador não tem assinatura de código, então clique em "Executar assim mesmo" se o SmartScreen bloquear
 - macOS: abra o DMG e arraste o Airlane para Aplicativos
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.12_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.12-1.x86_64.rpm`

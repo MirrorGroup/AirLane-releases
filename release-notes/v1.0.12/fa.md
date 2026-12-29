@@ -13,7 +13,7 @@
 - **بدون نوشتن فایل پیکربندی**: اشتراک را وارد کنید و مسیر هوش مصنوعی، پخش آنلاین یا بازی را در رابط برنامه انتخاب کنید
 - **ابزارهای داخلی**: انتخاب خودکار مسیر، جایگزینی هنگام خرابی، ردیابی مسیر، آزمون دسترسی به سرویس‌ها، آزمون نشت و عیب‌یابی شبکه
 
-> **AirLane 1.0.12 Beta منتشر شد.** اشتراک‌ها پروتکل‌های بیشتری را وارد می‌کنند و برای هر سیاست می‌توانید منطقه انتخاب کنید. نسخه‌های macOS، Linux و OpenWrt به‌روز شده‌اند؛ نسخهٔ 1.0.12 برای Windows و Android به‌زودی می‌آید و جدول فعلاً 1.0.11 را نشان می‌دهد. منتظر پرسش‌ها و پیشنهادهای شما هستیم: [در GitHub یک issue ثبت کنید](https://github.com/MirrorGroup/AirLane-releases/issues) یا به [گروه تلگرام](https://t.me/airlanecloud) ما بپیوندید.
+> **AirLane 1.0.12 Beta منتشر شد.** اشتراک‌ها پروتکل‌های بیشتری را وارد می‌کنند و برای هر سیاست می‌توانید منطقه انتخاب کنید. نسخه‌های macOS، Linux، OpenWrt، Windows و Android همگی به‌روز شده‌اند. منتظر پرسش‌ها و پیشنهادهای شما هستیم: [در GitHub یک issue ثبت کنید](https://github.com/MirrorGroup/AirLane-releases/issues) یا به [گروه تلگرام](https://t.me/airlanecloud) ما بپیوندید.
 
 وب‌سایت رسمی: [airlane.cloud](https://www.airlane.cloud/en) · صفحهٔ رسمی دانلود: [airlane.cloud/download](https://www.airlane.cloud/en/download)
 
@@ -23,9 +23,9 @@
 
 | پلتفرم | فایل |
 | --- | --- |
-| Windows 10/11 (64-bit), 1.0.11 | [.exe (پیشنهادی)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/Airlane_1.0.11_x64_en-US.msi) |
+| Windows 10/11 (64-bit) | [.exe (پیشنهادی)](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_x64-setup.exe) · [.msi](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_x64_en-US.msi) |
 | macOS 10.15+ (Intel / Apple silicon) | [.dmg](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_universal.dmg) |
-| Android 8.0+ (64-bit), 1.0.11 | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.11-beta/airlane_1.0.11_android_arm64.apk) |
+| Android 8.0+ (64-bit) | [.apk](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_android_arm64.apk) |
 | Ubuntu 22.04+ / Debian 12+ | [.deb x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_amd64.deb) · [.deb ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane_1.0.12_arm64.deb) |
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.ipk) |
@@ -54,13 +54,13 @@
 ### رفع اشکال
 
 - سیاست پشتیبان گروه خروجی انتخاب‌شده را نادیده می‌گرفت و ترافیک بدون قانون از خروجی قبلی می‌رفت
-- در گوشی، کلیدهای Fake-IP و تفکیک DNS داخلی/خارجی کار نمی‌کردند (در iPhone رفع شده و در Android با بستهٔ 1.0.12 می‌آید)
+- در گوشی، کلیدهای Fake-IP و تفکیک DNS داخلی/خارجی کار نمی‌کردند
 
 تغییرات 1.0.11 در [صفحهٔ نسخهٔ پیشین](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.11-beta) آمده است.
 
 ## نصب
 
-- Windows: فایل `Airlane_1.0.11_x64-setup.exe` را اجرا کنید؛ فایل نصب امضای دیجیتال ندارد، پس در پنجرهٔ SmartScreen گزینهٔ Run anyway را بزنید
+- Windows: فایل `Airlane_1.0.12_x64-setup.exe` را اجرا کنید؛ فایل نصب امضای دیجیتال ندارد، پس در پنجرهٔ SmartScreen گزینهٔ Run anyway را بزنید
 - macOS: فایل DMG را باز کنید و Airlane را به پوشهٔ Applications بکشید
 - Ubuntu / Debian: `sudo apt install ./Airlane_1.0.12_amd64.deb`
 - Fedora: `sudo dnf install ./Airlane-1.0.12-1.x86_64.rpm`
