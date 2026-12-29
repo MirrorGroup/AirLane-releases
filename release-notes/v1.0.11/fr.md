@@ -34,13 +34,48 @@ Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphon
 
 ## Nouveautés depuis la 1.0.10
 
-- **Usage réel sur l'accueil** : connexions et trafic sont comptés selon la sortie réellement utilisée, conservés après la fermeture d'une connexion et mis à jour pendant les longues sessions
-- **Sortie visible en mode direct et global** : le mode direct affiche l'adresse publique et les adresses locales ; le mode global, le nœud actuel et son adresse publique, avec changement en un clic
-- **Page des ensembles de règles repensée** : chaque liste indique son contenu, la route du trafic et la date de mise à jour, et peut servir à créer une classe de trafic
-- **Menus mieux rangés** : instantanés, partage, chaîne de routage et simulation sont dans Outils ; l'analyse des correspondances est dans Analyses
-- **Stratégies plus claires** : une stratégie avec groupe de sortie n'affiche que les nœuds réellement utilisés
-- **macOS** : correction de l'erreur « noyau introuvable » en mode TUN et du proxy système ; nouvelle interface, comme sur Linux et OpenWrt
-- **Statistiques plus justes** : le trafic direct sans règle n'est plus compté comme passant par le proxy
+### Interface et apparence
+
+- **Nouvelle interface de bureau** : mise en page, typographie et cartes repensées. Elle arrive sur macOS et s'améliore sur Linux et OpenWrt
+- **Réglages dès l'accueil** : mode règles, global ou direct, proxy système et TUN s'appliquent aussitôt, sans reconnexion
+- **Apparence personnalisable** : couleurs de thème ou couleur libre, quatre styles (doux, ambiant, vif, mono) et mode noir pur pour écrans OLED
+- **Guide de premier lancement** : explique le tri et la route du trafic, puis aide à ajouter un abonnement ou à restaurer une sauvegarde
+- **Couleurs de latence réglables** : à vous de fixer les seuils vert, jaune et rouge
+
+### Données de l'accueil
+
+- **Usage exact par route** : connexions et trafic sont comptés selon la sortie réelle ; une route active n'affiche plus 0
+- **Le trafic reste compté après la fermeture d'une connexion** et se met à jour pendant les longues sessions ; les connexions actives ne sont plus plafonnées à 200
+- **Le mode direct** affiche l'adresse publique, le lieu, le fournisseur et les adresses locales
+- **Le mode global** affiche le nœud actuel, son adresse publique, la latence et le trafic ; cliquez sur un nœud pour changer
+
+### Abonnements et sorties
+
+- **La mise à jour d'un abonnement le synchronise vraiment** : nœuds ajoutés, modifiés et retirés, avec leur nombre
+- **Vos réglages sont conservés** : sorties choisies, groupes et chaînes restent valides, les groupes régionaux gardent mode et sélection
+- **Les nœuds existants sont protégés** si le fournisseur renvoie un abonnement vide
+- **Sorties d'autres abonnements** : leurs nœuds sont classés par source et sélectionnables directement
+
+### Stratégies et ensembles de règles
+
+- **Page des ensembles de règles repensée** : classement par source, contenu, route des correspondances et date de mise à jour
+- **Trois façons d'en ajouter** : prêts à l'emploi, par URL (.list / .txt / .srs, mise à jour quotidienne) ou les vôtres ; plusieurs à la fois, ou pour créer une classe de trafic
+- **En cas d'échec de mise à jour**, l'effet et la solution sont expliqués ; avant suppression, vous voyez où la liste sert
+- **Les stratégies n'affichent que les nœuds réellement utilisés** : le groupe de sortie prime, et les changements touchant d'autres stratégies sont à confirmer
+
+### Outils et analyses
+
+- Instantanés, partage et export, chaîne de routage, simulation et chemin de transfert sont dans Outils ; l'analyse des correspondances est dans Analyses
+- Les onglets Stratégies et Proxys suivent l'ordre d'utilisation
+
+### Corrections
+
+- macOS : le mode TUN ne démarrait pas (« noyau introuvable »)
+- macOS : le proxy système cessait de fonctionner en passant du Wi-Fi au câble ; il suit maintenant le réseau et signale les échecs
+- L'ajout d'un ensemble de règles échouait toujours
+- Le mode global restait en direct avec certains modèles importés
+- Le trafic direct sans règle était compté comme proxy et Analyses pouvait compter le trafic deux fois
+- Texte superposé dans la carte de trafic en fenêtre étroite
 
 Les changements de la 1.0.10 sont sur la [page de la version précédente](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta).
 

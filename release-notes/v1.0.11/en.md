@@ -34,13 +34,48 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 
 ## What's new since 1.0.10
 
-- **Real usage on the home page**: connections and traffic are counted by the exit they actually use, stay counted after a connection closes, and keep updating over long sessions
-- **See your exit in direct and global mode**: direct mode shows your public and local interface addresses; global mode shows the current node and its public address, and one click switches nodes
-- **Redesigned rule sets page**: each list shows what it contains, where matching traffic goes and when it was updated, and can be turned into a traffic class
-- **Tidier menus**: snapshots, sharing, route chain and match simulation are now in Tools, hit analysis is in Insights, and the Policies and Proxies tabs follow the order you use them
-- **Clearer policies**: a policy that uses an exit group shows only the nodes that really apply
-- **macOS**: fixed TUN mode failing with a “core not found” error, fixed system proxy setup, and brought the new interface already used on Linux and OpenWrt
-- **More accurate stats**: direct traffic that matched no rule is no longer counted as proxied
+### Interface and appearance
+
+- **New desktop interface**: redesigned layout, type and cards. It is new on macOS and further refined on Linux and OpenWrt
+- **Switch from the home page**: rule / global / direct mode, system proxy and TUN take effect at once, with no reconnect
+- **Make it yours**: theme colors or a custom color, four color styles (soft, ambient, vivid, mono) and a pure black mode for OLED screens
+- **First-run guide**: explains how traffic is classified and routed, then helps you add a subscription or restore a backup
+- **Adjustable latency colors**: choose which values count as green, yellow and red
+
+### Home page data
+
+- **Accurate usage per route**: connections and traffic are counted by the exit they actually use, so busy routes no longer show 0
+- **Traffic stays counted after a connection closes** and keeps updating over long sessions; active connections are no longer capped at 200
+- **Direct mode** shows your public address, location, ISP and local interface addresses
+- **Global mode** shows the current node, public address, latency and traffic; click a node to switch
+
+### Subscriptions and exits
+
+- **Updating a subscription really syncs it**: new, changed and removed nodes are matched, and you see how many were added or removed
+- **Your settings survive updates**: chosen exits, exit pools and proxy chains keep working, and regional pools keep their mode and selection
+- **Existing nodes are protected** when a provider returns an empty subscription
+- **Pick exits across subscriptions**: nodes from other subscriptions are listed by source
+
+### Policies and rule sets
+
+- **Redesigned rule sets page**: grouped by source, showing what each list contains, where matches go and when it was updated
+- **Three ways to add rule sets**: ready-made, from a URL (.list / .txt / .srs detected automatically, updated daily) or your own; add several at once, or turn one into a traffic class
+- **Failed updates explain the impact and what to do**, and deleting shows which classes use the list
+- **Policies show only the nodes that really apply**: an exit group takes precedence, and you confirm changes that affect other policies
+
+### Tools and Insights
+
+- Snapshots, sharing and export, route chain, match simulation and route path are now in Tools; hit analysis is in Insights
+- Tabs on the Policies and Proxies pages follow the order you use them
+
+### Fixes
+
+- macOS: TUN mode failed to start with a “core not found” error
+- macOS: the system proxy stopped working after switching between Wi-Fi and Ethernet; it now follows the network and reports failures
+- Adding a rule set always failed and never downloaded
+- Global mode still went direct with some imported templates
+- Direct traffic that matched no rule was counted as proxied, and Insights could count traffic twice
+- Overlapping text in the live traffic card in narrow windows
 
 For the 1.0.10 changes, see the [previous release](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta).
 

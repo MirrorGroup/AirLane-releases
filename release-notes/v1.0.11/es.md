@@ -34,13 +34,48 @@ Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 
 ## Novedades respecto a la 1.0.10
 
-- **Uso real en la página de inicio**: las conexiones y el tráfico se cuentan por la salida que usan de verdad, se conservan al cerrarse la conexión y siguen actualizándose en sesiones largas
-- **La salida visible en modo directo y global**: el modo directo muestra la IP pública y las direcciones locales; el global, el nodo actual y su IP pública, y se cambia con un clic
-- **Nueva página de conjuntos de reglas**: cada lista indica qué contiene, por dónde sale el tráfico y cuándo se actualizó, y permite crear una clase de tráfico
-- **Menús más ordenados**: instantáneas, compartir, cadena de rutas y simulación están en Herramientas; el análisis de coincidencias, en Análisis
-- **Políticas más claras**: una política con grupo de salida muestra solo los nodos que se aplican
-- **macOS**: corregidos el error «núcleo no encontrado» en modo TUN y el proxy del sistema; incluye la nueva interfaz de Linux y OpenWrt
-- **Estadísticas más precisas**: el tráfico directo sin regla ya no cuenta como tráfico por proxy
+### Interfaz y apariencia
+
+- **Nueva interfaz de escritorio**: diseño, tipografía y tarjetas renovados. Llega por primera vez a macOS y mejora en Linux y OpenWrt
+- **Cambios desde el inicio**: modo de reglas, global o directo, proxy del sistema y TUN se aplican al momento, sin reconectar
+- **Apariencia a su gusto**: colores de tema o uno propio, cuatro estilos (suave, ambiental, vivo, mono) y modo negro puro para OLED
+- **Guía inicial**: explica cómo se clasifica y dirige el tráfico, y ayuda a añadir una suscripción o restaurar una copia
+- **Colores de latencia ajustables**: usted decide qué es verde, amarillo o rojo
+
+### Datos de la página de inicio
+
+- **Uso exacto por ruta**: las conexiones y el tráfico se cuentan por la salida real; las rutas activas ya no muestran 0
+- **El tráfico se conserva al cerrarse la conexión** y sigue actualizándose en sesiones largas; las conexiones activas ya no se limitan a 200
+- **El modo directo** muestra la IP pública, la ubicación, el proveedor y las direcciones locales
+- **El modo global** muestra el nodo actual, su IP pública, la latencia y el tráfico; haga clic en un nodo para cambiar
+
+### Suscripciones y salidas
+
+- **Actualizar una suscripción la sincroniza de verdad**: nodos nuevos, modificados y retirados, con el recuento de altas y bajas
+- **Sus ajustes se conservan**: salidas elegidas, grupos y cadenas siguen funcionando, y los grupos regionales mantienen modo y selección
+- **Los nodos actuales se protegen** si el proveedor devuelve una suscripción vacía
+- **Salidas de otras suscripciones**: sus nodos aparecen por origen y se pueden elegir directamente
+
+### Políticas y conjuntos de reglas
+
+- **Nueva página de conjuntos de reglas**: agrupados por origen, con su contenido, la ruta de las coincidencias y la última actualización
+- **Tres formas de añadirlos**: ya preparados, desde una URL (.list / .txt / .srs, actualización diaria) o propios; varios a la vez, o para crear una clase de tráfico
+- **Si falla una actualización** se explica el efecto y la solución, y antes de borrar se ve dónde se usa
+- **Las políticas muestran solo los nodos que se aplican**: manda el grupo de salida y se confirman los cambios que afectan a otras
+
+### Herramientas y análisis
+
+- Instantáneas, compartir y exportar, cadena de rutas, simulación y ruta de reenvío están en Herramientas; el análisis de coincidencias, en Análisis
+- Las pestañas de Políticas y Proxies siguen el orden de uso
+
+### Correcciones
+
+- macOS: el modo TUN no arrancaba por el error «núcleo no encontrado»
+- macOS: el proxy del sistema dejaba de funcionar al pasar de Wi-Fi a cable; ahora sigue a la red y avisa de los fallos
+- Añadir un conjunto de reglas fallaba siempre
+- El modo global seguía en directo con algunas plantillas importadas
+- El tráfico directo sin regla contaba como proxy y Análisis podía contar tráfico dos veces
+- Texto superpuesto en la tarjeta de tráfico en ventanas estrechas
 
 Los cambios de la 1.0.10 están en la [versión anterior](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta).
 

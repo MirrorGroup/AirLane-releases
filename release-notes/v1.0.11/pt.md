@@ -34,13 +34,48 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 
 ## Novidades em relação à 1.0.10
 
-- **Uso real na página inicial**: conexões e tráfego são contados pela saída realmente usada, continuam contados após a conexão fechar e seguem atualizando em sessões longas
-- **Saída visível nos modos direto e global**: o modo direto mostra o IP público e os endereços locais; o global, o nó atual e seu IP público, com troca em um clique
-- **Nova página de conjuntos de regras**: cada lista mostra o que contém, por onde o tráfego sai e quando foi atualizada, e pode virar uma classe de tráfego
-- **Menus mais organizados**: instantâneos, compartilhamento, cadeia de rotas e simulação ficam em Ferramentas; a análise de acertos, em Análises
-- **Políticas mais claras**: uma política com grupo de saída mostra só os nós que valem
-- **macOS**: corrigidos o erro “núcleo não encontrado” no modo TUN e o proxy do sistema; traz a nova interface já usada no Linux e no OpenWrt
-- **Estatísticas mais precisas**: tráfego direto sem regra não conta mais como tráfego por proxy
+### Interface e aparência
+
+- **Nova interface para desktop**: layout, tipografia e cartões redesenhados. Chega ao macOS e melhora no Linux e no OpenWrt
+- **Mudanças direto do início**: modo de regras, global ou direto, proxy do sistema e TUN valem na hora, sem reconectar
+- **Aparência do seu jeito**: cores de tema ou uma cor própria, quatro estilos (suave, ambiente, vivo, mono) e modo preto puro para OLED
+- **Guia de primeiro uso**: explica como o tráfego é classificado e encaminhado e ajuda a adicionar uma assinatura ou restaurar um backup
+- **Cores de latência ajustáveis**: você define o que é verde, amarelo e vermelho
+
+### Dados da página inicial
+
+- **Uso exato por rota**: conexões e tráfego são contados pela saída real; rotas ativas não mostram mais 0
+- **O tráfego continua contado após a conexão fechar** e segue atualizando em sessões longas; conexões ativas não param mais em 200
+- **O modo direto** mostra IP público, local, provedor e endereços locais
+- **O modo global** mostra o nó atual, IP público, latência e tráfego; clique em um nó para trocar
+
+### Assinaturas e saídas
+
+- **Atualizar uma assinatura sincroniza de verdade**: nós novos, alterados e removidos, com a contagem
+- **Seus ajustes são mantidos**: saídas escolhidas, grupos e cadeias continuam valendo, e os grupos regionais mantêm modo e seleção
+- **Os nós atuais são protegidos** se o provedor devolver uma assinatura vazia
+- **Saídas de outras assinaturas**: os nós aparecem por origem e podem ser escolhidos direto
+
+### Políticas e conjuntos de regras
+
+- **Nova página de conjuntos de regras**: agrupados por origem, com conteúdo, rota das correspondências e última atualização
+- **Três formas de adicionar**: prontos, por URL (.list / .txt / .srs, atualização diária) ou seus; vários de uma vez, ou para criar uma classe de tráfego
+- **Se a atualização falhar**, o efeito e a solução são explicados; antes de excluir, você vê onde a lista é usada
+- **As políticas mostram só os nós que valem**: o grupo de saída tem prioridade, e mudanças que afetam outras políticas pedem confirmação
+
+### Ferramentas e análises
+
+- Instantâneos, compartilhamento e exportação, cadeia de rotas, simulação e caminho de encaminhamento ficam em Ferramentas; a análise de acertos, em Análises
+- As abas de Políticas e Proxies seguem a ordem de uso
+
+### Correções
+
+- macOS: o modo TUN não iniciava com o erro “núcleo não encontrado”
+- macOS: o proxy do sistema parava ao trocar entre Wi-Fi e cabo; agora acompanha a rede e avisa sobre falhas
+- Adicionar um conjunto de regras sempre falhava
+- O modo global continuava direto com alguns modelos importados
+- Tráfego direto sem regra contava como proxy, e Análises podia contar tráfego duas vezes
+- Texto sobreposto no cartão de tráfego em janelas estreitas
 
 As mudanças da 1.0.10 estão na [versão anterior](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.10-beta).
 
