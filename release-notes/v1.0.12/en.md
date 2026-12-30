@@ -26,7 +26,7 @@ Official website: [airlane.cloud](https://www.airlane.cloud/en) · Official down
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/Airlane-1.0.12-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.12-beta/airlane_1.0.12_openwrt_armv7.apk) |
-| iPhone / iPad | In TestFlight beta, not public yet |
+| iPhone / iPad (iOS 16+) | [TestFlight public beta](https://testflight.apple.com/join/8zT3f2ps) |
 
 The OpenWrt `.apk` files are for routers, not Android phones.
 
@@ -76,6 +76,7 @@ For the 1.0.11 changes, see the [previous release](https://github.com/MirrorGrou
   - 25.12+: `apk update && apk add --allow-untrusted /tmp/airlane_1.0.12_openwrt_x86_64.apk`
   - then open it from Services → AirLane in LuCI
 - Android: download the `.apk` and install; it is signed with a debug certificate — uninstall the old build first if the signature does not match
+- iPhone / iPad: install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app, then open the [beta link](https://testflight.apple.com/join/8zT3f2ps) on your device and tap Accept and Install
 
 ## Known limitations
 
