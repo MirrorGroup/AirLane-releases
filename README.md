@@ -25,7 +25,7 @@
 - **自带排查工具**：链路追踪、泄漏检测、网络诊断、解锁检测
 - **省电可调**：单独的「省电」设置，控制后台刷新和检测频率
 
-iOS 版目前在 TestFlight 内测，不在本页提供下载。
+iOS 版正在公开测试（需要 iOS 16 以上）：先安装苹果的 [TestFlight](https://apps.apple.com/app/testflight/id899247664)，再在 iPhone 或 iPad 上打开[测试链接](https://testflight.apple.com/join/8zT3f2ps)。
 
 ### macOS
 

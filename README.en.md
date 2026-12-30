@@ -25,7 +25,7 @@ This repository is the official distribution channel for AirLane client builds (
 - **Built-in troubleshooting**: route tracing, leak test, network diagnostics and unlock test
 - **Tunable battery use**: a dedicated power-saving section for background refresh and checks
 
-The iOS app is in TestFlight beta and is not available for download here.
+The iOS app is in public beta (iOS 16 or later): install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app, then open the [beta link](https://testflight.apple.com/join/8zT3f2ps) on your iPhone or iPad.
 
 ### macOS
 
