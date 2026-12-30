@@ -32,6 +32,26 @@ The OpenWrt `.apk` files are for routers, not Android phones.
 
 ## What's new since 1.0.11
 
+### Latest update: node editing, more rule sets, fewer drops
+
+All packages were rebuilt again and are still numbered 1.0.12.
+
+- **Edit nodes you added yourself**: change the name, server, port, credentials, transport and TLS of nodes added by link, QR code, web proxy or WireGuard, and delete single nodes on phones; subscription nodes cannot be edited
+- **More ready-made rule sets, updated online**: new sets for Google, Microsoft, Apple, Iran, Russia and more; phones can now search and add several at once
+- **Built-in policies stay in use after an import**: policies that come with a subscription are saved as a template to switch to when you want; the import shows how many rules it has and how many are usable
+- **More complete Clash rule set conversion**: more formats are supported, and you see how many unsupported entries were skipped
+- **Incomplete subscription links are recognised**: a link without https:// no longer fails with a confusing error
+- **Google services now use the proxy**: Google Play, Google Search and other Google domains are no longer sent direct as if they were Chinese sites; the bundled rule sets are the December 30 version and check for updates soon after installation
+- **More accurate node latency (iPhone, Android)**: the home, policy and proxy pages share the same test results, so fewer nodes are wrongly shown as untested; rule sets are no longer shown as not downloaded after resetting policies
+- **Rule sets merged into traffic classes**: presets, your own classes and those from subscriptions are now in one list, and policies pick from it; the entries on the phone Policies page are now full width
+- **Android background tips now match your phone brand**; the GitHub, X and Telegram icons in Tools now open on iPhone
+- **Android**: fewer drops in the background, no more false “not connected” status or wrong network choice after switching networks, plus a guide to background settings
+- **Windows**: fixed live connections failing on some websites when the system proxy is on
+- **OpenWrt**: connecting and network diagnostics now warn you when a disabled proxy plugin is still competing with AirLane for traffic
+- **iPhone / iPad**: fixed the VPN dropping during speed tests with many nodes; up to 1,000 nodes can be stored. Available in the new TestFlight build
+
+**If you already have 1.0.12**, you will not see an update prompt; download and install again. On Windows, run the installer; on macOS and Android, install over the old version; on OpenWrt, the steps below upgrade it; on Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, on Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. Please report any problems.
+
 ### December 30 update (Windows, macOS, Linux, OpenWrt, Android)
 
 All packages were rebuilt and are still numbered 1.0.12.
@@ -42,8 +62,6 @@ All packages were rebuilt and are still numbered 1.0.12.
 - **More accurate hit counts**: each policy counts its own hits per day; the clean-up button no longer deletes classes with several conditions that are still in use, and asks before deleting
 - **Android keeps counting in the background**: traffic used while the app is in the background is added, and the connection time no longer resets when the system closes the app
 - **OpenWrt**: DNS settings left behind by another proxy plugin no longer break name resolution
-
-**If you already have 1.0.12**, you will not see an update prompt; download and install again. On Windows, run the installer; on macOS and Android, install over the old version; on OpenWrt, the steps below upgrade it; on Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, on Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. These Linux packages have not been install- or connection-tested; please report any problems.
 
 ### Subscription import
 

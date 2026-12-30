@@ -32,6 +32,26 @@ Os arquivos `.apk` do OpenWrt são para roteadores, não para celulares Android.
 
 ## Novidades em relação à 1.0.11
 
+### Última atualização: edição de nós, mais conjuntos de regras, menos quedas
+
+Todos os pacotes foram recompilados novamente e continuam na versão 1.0.12.
+
+- **Edite os nós que você adicionou**: altere nome, servidor, porta, credenciais, transporte e TLS dos nós adicionados por link, QR code, proxy web ou WireGuard, e exclua nós individuais no celular; nós de assinaturas não podem ser editados
+- **Mais conjuntos de regras prontos, atualizados online**: novos conjuntos para Google, Microsoft, Apple, Irã, Rússia e outros; no celular já dá para buscar e adicionar vários de uma vez
+- **As políticas internas continuam em uso após importar**: as políticas da assinatura são salvas como modelo para você ativar quando quiser; a importação mostra quantas regras ela tem e quantas funcionam
+- **Conversão mais completa de conjuntos de regras do Clash**: mais formatos são aceitos e o número de entradas ignoradas é exibido
+- **Links de assinatura incompletos são reconhecidos**: um link sem https:// não gera mais um erro confuso
+- **Os serviços do Google passam pelo proxy**: Google Play, a busca e outros domínios do Google não saem mais direto como se fossem sites chineses; os conjuntos de regras incluídos são os de 30 de dezembro e buscam atualizações logo após a instalação
+- **Latência dos nós mais precisa (iPhone, Android)**: as páginas inicial, de políticas e de proxy usam os mesmos resultados, então menos nós aparecem como não testados por engano; após redefinir as políticas, os conjuntos de regras não aparecem mais como não baixados
+- **Conjuntos de regras agora ficam nas classes de tráfego**: as predefinidas, as suas e as de assinaturas estão em uma só lista, usada também pelas políticas; as entradas da página Políticas no celular ocupam toda a largura
+- **As dicas de segundo plano no Android seguem a marca do celular**; os ícones do GitHub, X e Telegram em Ferramentas agora abrem no iPhone
+- **Android**: menos quedas em segundo plano, sem falso “não conectado” nem rede errada ao trocar de rede, e um guia de configurações de segundo plano
+- **Windows**: corrigidas as conexões em tempo real que falhavam em alguns sites com o proxy do sistema ligado
+- **OpenWrt**: ao conectar e no diagnóstico de rede, há um aviso se um plugin de proxy desativado ainda disputa o tráfego
+- **iPhone / iPad**: corrigida a queda da VPN ao testar muitos nós; é possível salvar até 1000 nós. Disponível na nova versão do TestFlight
+
+**Se você já tem a 1.0.12**, não verá aviso de atualização: baixe e instale de novo. No Windows, execute o instalador; no macOS e no Android, instale por cima da versão anterior; no OpenWrt, os passos abaixo fazem a atualização; no Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb` e no Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. Relate qualquer problema.
+
 ### Atualização de 30 de dezembro (Windows, macOS, Linux, OpenWrt, Android)
 
 Todos os pacotes foram recompilados e continuam na versão 1.0.12.
@@ -42,8 +62,6 @@ Todos os pacotes foram recompilados e continuam na versão 1.0.12.
 - **Contagem de correspondências mais precisa**: cada política conta as suas por dia; o botão de limpeza não apaga mais classes com várias condições em uso e pede confirmação
 - **O Android também conta em segundo plano**: o tráfego usado em segundo plano é somado e o tempo de conexão não zera se o sistema fechar o app
 - **OpenWrt**: configurações de DNS deixadas por outro plugin de proxy não impedem mais a resolução de nomes
-
-**Se você já tem a 1.0.12**, não verá aviso de atualização: baixe e instale de novo. No Windows, execute o instalador; no macOS e no Android, instale por cima da versão anterior; no OpenWrt, os passos abaixo fazem a atualização; no Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb` e no Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. A instalação e a conexão destes pacotes Linux não foram testadas; relate qualquer problema.
 
 ### Importação de assinaturas
 

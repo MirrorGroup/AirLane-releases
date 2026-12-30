@@ -32,6 +32,26 @@ Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 
 ## Novedades respecto a la 1.0.11
 
+### Última actualización: edición de nodos, más conjuntos de reglas, menos cortes
+
+Todos los paquetes se han vuelto a compilar y siguen siendo la 1.0.12.
+
+- **Edite los nodos añadidos a mano**: cambie nombre, servidor, puerto, credenciales, transporte y TLS de los nodos añadidos por enlace, código QR, proxy web o WireGuard, y elimine nodos sueltos en el teléfono; los de una suscripción no se pueden editar
+- **Más conjuntos de reglas listos, actualizados en línea**: nuevos conjuntos para Google, Microsoft, Apple, Irán, Rusia y otros; en el teléfono ya se puede buscar y añadir varios a la vez
+- **Las políticas integradas se mantienen al importar**: las políticas de la suscripción se guardan como plantilla para cambiar cuando quiera; al importar se ve cuántas reglas trae y cuántas sirven
+- **Conversión más completa de conjuntos de reglas de Clash**: admite más formatos y muestra cuántas entradas se omitieron
+- **Reconoce enlaces de suscripción incompletos**: un enlace sin https:// ya no da un error confuso
+- **Los servicios de Google pasan por el proxy**: Google Play, la búsqueda y otros dominios de Google ya no salen en directo como si fueran sitios chinos; los conjuntos de reglas incluidos son los del 30 de diciembre y buscan actualizaciones poco después de instalar
+- **Latencia de nodos más precisa (iPhone, Android)**: las páginas de inicio, políticas y proxy comparten los mismos resultados, así que menos nodos aparecen como no probados por error; tras restablecer las políticas, los conjuntos de reglas ya no figuran como no descargados
+- **Los conjuntos de reglas pasan a las clases de tráfico**: las predefinidas, las tuyas y las de suscripciones están en una sola lista, y las políticas eligen de ella; las entradas de la página Políticas del teléfono ocupan todo el ancho
+- **Los consejos de segundo plano en Android dependen de la marca del teléfono**; los iconos de GitHub, X y Telegram en Herramientas ya se abren en iPhone
+- **Android**: menos cortes en segundo plano, sin falsos avisos de «no conectado» ni red equivocada al cambiar de red, y una guía de ajustes en segundo plano
+- **Windows**: corregidas las conexiones en tiempo real que fallaban en algunos sitios con el proxy del sistema activado
+- **OpenWrt**: al conectar y en el diagnóstico de red se avisa si un plugin de proxy desactivado sigue compitiendo por el tráfico
+- **iPhone / iPad**: corregido el corte de la VPN al probar muchos nodos; se pueden guardar hasta 1000. Disponible en la nueva versión de TestFlight
+
+**Si ya tiene la 1.0.12**, no verá un aviso de actualización: descargue e instale de nuevo. En Windows, ejecute el instalador; en macOS y Android, instale encima de la versión anterior; en OpenWrt, los pasos de abajo la actualizan; en Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb` y en Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. Avise de cualquier problema.
+
 ### Actualización del 30 de diciembre (Windows, macOS, Linux, OpenWrt, Android)
 
 Todos los paquetes se han vuelto a compilar y siguen siendo la 1.0.12.
@@ -42,8 +62,6 @@ Todos los paquetes se han vuelto a compilar y siguen siendo la 1.0.12.
 - **Recuento de coincidencias más preciso**: cada política cuenta las suyas por día; el botón de limpieza ya no borra clases con varias condiciones en uso y pide confirmación
 - **Android también cuenta en segundo plano**: se suma el tráfico usado en segundo plano y el tiempo de conexión no vuelve a cero si el sistema cierra la app
 - **OpenWrt**: los ajustes de DNS que deja otro plugin de proxy ya no impiden resolver nombres
-
-**Si ya tiene la 1.0.12**, no verá un aviso de actualización: descargue e instale de nuevo. En Windows, ejecute el instalador; en macOS y Android, instale encima de la versión anterior; en OpenWrt, los pasos de abajo la actualizan; en Ubuntu / Debian use `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb` y en Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. No se ha probado la instalación ni la conexión de estos paquetes de Linux; avise de cualquier problema.
 
 ### Importación de suscripciones
 

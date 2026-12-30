@@ -32,6 +32,26 @@ Les fichiers `.apk` pour OpenWrt sont destinés aux routeurs, pas aux téléphon
 
 ## Nouveautés depuis la 1.0.11
 
+### Dernière mise à jour : modification des nœuds, plus de jeux de règles, moins de coupures
+
+Tous les paquets ont de nouveau été recompilés et restent en version 1.0.12.
+
+- **Modifiez les nœuds ajoutés à la main** : nom, serveur, port, identifiants, transport et TLS des nœuds ajoutés par lien, code QR, proxy web ou WireGuard, et suppression à l'unité sur téléphone ; les nœuds d'un abonnement ne sont pas modifiables
+- **Plus de jeux de règles prêts à l'emploi, mis à jour en ligne** : nouveaux jeux pour Google, Microsoft, Apple, l'Iran, la Russie et d'autres ; sur téléphone, on peut chercher et en ajouter plusieurs à la fois
+- **Les stratégies intégrées restent actives après un import** : celles de l'abonnement sont enregistrées comme modèle à activer quand vous le souhaitez ; l'import indique combien de règles il contient et combien sont utilisables
+- **Conversion plus complète des jeux de règles Clash** : davantage de formats sont pris en charge et le nombre d'entrées ignorées est affiché
+- **Liens d'abonnement incomplets reconnus** : un lien sans https:// ne provoque plus d'erreur obscure
+- **Les services Google passent par le proxy** : Google Play, la recherche et les autres domaines Google ne sont plus joints en direct comme des sites chinois ; les jeux de règles intégrés datent du 30 décembre et cherchent des mises à jour peu après l'installation
+- **Latence des nœuds plus fiable (iPhone, Android)** : les pages d'accueil, de stratégies et de proxy partagent les mêmes résultats, moins de nœuds sont donc indiqués à tort comme non testés ; après une réinitialisation des stratégies, les jeux de règles ne sont plus indiqués comme non téléchargés
+- **Les jeux de règles rejoignent les classes de trafic** : les classes prédéfinies, les vôtres et celles des abonnements sont dans une seule liste, où les stratégies puisent ; les entrées de la page Stratégies du téléphone occupent toute la largeur
+- **Les conseils d’arrière-plan sur Android s’adaptent à la marque du téléphone** ; les icônes GitHub, X et Telegram des Outils s’ouvrent désormais sur iPhone
+- **Android** : moins de coupures en arrière-plan, plus de faux « non connecté » ni de mauvais réseau après un changement, et un guide des réglages d'arrière-plan
+- **Windows** : correction des connexions en temps réel qui échouaient sur certains sites avec le proxy système activé
+- **OpenWrt** : à la connexion et dans le diagnostic réseau, un avertissement s'affiche si un plugin de proxy désactivé capte encore le trafic
+- **iPhone / iPad** : correction de la coupure du VPN lors du test de nombreux nœuds ; jusqu'à 1000 nœuds peuvent être enregistrés. Disponible dans la nouvelle version TestFlight
+
+**Si vous avez déjà la 1.0.12**, aucune notification n'apparaîtra : téléchargez et réinstallez. Sur Windows, lancez l'installateur ; sur macOS et Android, installez par-dessus l'ancienne version ; sur OpenWrt, les étapes ci-dessous la mettent à jour ; sur Ubuntu / Debian, utilisez `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, sur Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. Signalez-nous tout problème.
+
 ### Mise à jour du 30 décembre (Windows, macOS, Linux, OpenWrt, Android)
 
 Tous les paquets ont été recompilés et restent en version 1.0.12.
@@ -42,8 +62,6 @@ Tous les paquets ont été recompilés et restent en version 1.0.12.
 - **Compteurs de correspondances plus précis** : chaque stratégie compte les siennes par jour ; le bouton de nettoyage ne supprime plus les classes à plusieurs conditions encore utilisées et demande confirmation
 - **Android compte aussi en arrière-plan** : le trafic utilisé en arrière-plan est ajouté et la durée de connexion ne repart plus de zéro si le système ferme l'app
 - **OpenWrt** : les réglages DNS laissés par un autre plugin de proxy n'empêchent plus la résolution des noms
-
-**Si vous avez déjà la 1.0.12**, aucune notification n'apparaîtra : téléchargez et réinstallez. Sur Windows, lancez l'installateur ; sur macOS et Android, installez par-dessus l'ancienne version ; sur OpenWrt, les étapes ci-dessous la mettent à jour ; sur Ubuntu / Debian, utilisez `sudo apt install --reinstall ./Airlane_1.0.12_amd64.deb`, sur Fedora `sudo dnf reinstall ./Airlane-1.0.12-1.x86_64.rpm`. L'installation et la connexion de ces paquets Linux n'ont pas été testées ; signalez tout problème.
 
 ### Import d'abonnements
 
