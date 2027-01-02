@@ -26,7 +26,7 @@ Sitio web oficial: [airlane.cloud](https://www.airlane.cloud/en) · Página ofic
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.apk) |
-| iPhone / iPad (iOS 16+) | [Beta pública en TestFlight](https://testflight.apple.com/join/8zT3f2ps) · ahora 1.0.12 (40), mismas funciones |
+| iPhone / iPad (iOS 16+) | [Beta pública en TestFlight](https://testflight.apple.com/join/8zT3f2ps) · ahora 1.0.13 |
 
 Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 
@@ -104,7 +104,7 @@ Los archivos `.apk` de OpenWrt son para routers, no para teléfonos Android.
 
 - **Cómo actualizar**: instala sobre la versión anterior; la configuración se conserva. Al buscar actualizaciones en la 1.0.12 aparece la nueva versión
 - **No vuelvas a una versión anterior**: las contraseñas de los nodos se cifran de otra forma y se convierten en el primer arranque; la 1.0.12 y anteriores no pueden leerlas y habría que actualizar de nuevo las suscripciones
-- **iPhone / iPad**: la 1.0.13 está pendiente de la revisión de Apple; TestFlight ofrece ahora la 1.0.12 (40), con las mismas funciones
+- **iPhone / iPad**: la 1.0.13 ya está disponible en TestFlight
 
 Los cambios de la 1.0.12 están en la [versión anterior](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).
 
