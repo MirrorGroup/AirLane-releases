@@ -30,7 +30,7 @@
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.apk) |
-| iPhone / iPad (iOS 16+) | [نسخهٔ آزمایشی عمومی در TestFlight](https://testflight.apple.com/join/8zT3f2ps) · اکنون 1.0.12 (40) با همان امکانات |
+| iPhone / iPad (iOS 16+) | [نسخهٔ آزمایشی عمومی در TestFlight](https://testflight.apple.com/join/8zT3f2ps) · اکنون 1.0.13 |
 
 <div dir="rtl">
 
@@ -110,7 +110,7 @@
 
 - **روش ارتقا**: روی نسخهٔ قبلی نصب کنید؛ پیکربندی حفظ می‌شود. بررسی به‌روزرسانی در 1.0.12 نسخهٔ تازه را نشان می‌دهد
 - **به نسخهٔ قدیمی برنگردید**: گذرواژهٔ گره‌ها اکنون به روش تازه‌ای رمزگذاری و در نخستین اجرا تبدیل می‌شود؛ 1.0.12 و قدیمی‌تر نمی‌توانند آن را بخوانند و باید اشتراک‌ها را دوباره به‌روز کنید
-- **iPhone / iPad**: نسخهٔ 1.0.13 در انتظار بررسی اپل است؛ اکنون 1.0.12 (40) با همان امکانات در TestFlight موجود است
+- **iPhone / iPad**: نسخهٔ 1.0.13 اکنون در TestFlight موجود است
 
 تغییرات 1.0.12 در [صفحهٔ نسخهٔ قبلی](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta) آمده است.
 
