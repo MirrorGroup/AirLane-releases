@@ -26,7 +26,7 @@
 | Fedora | [.rpm x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.x86_64.rpm) · [.rpm ARM64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/Airlane-1.0.13-1.aarch64.rpm) |
 | OpenWrt 22.03 ~ 24.10 | .ipk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.ipk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.ipk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.ipk) |
 | OpenWrt 25.12+ | .apk: [x86_64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_x86_64.apk) · [aarch64](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_aarch64.apk) · [armv7](https://github.com/MirrorGroup/AirLane-releases/releases/download/v1.0.13-beta/airlane_1.0.13_openwrt_armv7.apk) |
-| iPhone / iPad (iOS 16+) | [Открытая бета в TestFlight](https://testflight.apple.com/join/8zT3f2ps) · сейчас 1.0.12 (40), те же функции |
+| iPhone / iPad (iOS 16+) | [Открытая бета в TestFlight](https://testflight.apple.com/join/8zT3f2ps) · сейчас 1.0.13 |
 
 Файлы `.apk` для OpenWrt предназначены для роутеров, а не для телефонов Android.
 
@@ -104,7 +104,7 @@
 
 - **Как обновиться**: установите поверх старой версии, настройки сохранятся. Проверка обновлений в 1.0.12 покажет новую версию
 - **Не возвращайтесь на старую версию**: пароли узлов теперь шифруются по-новому и преобразуются при первом запуске; 1.0.12 и более ранние их не прочитают, и подписки придётся обновить заново
-- **iPhone / iPad**: 1.0.13 ожидает проверки Apple; сейчас в TestFlight доступна 1.0.12 (40) с теми же функциями
+- **iPhone / iPad**: 1.0.13 доступна в TestFlight
 
 Изменения 1.0.12 — на [странице предыдущего выпуска](https://github.com/MirrorGroup/AirLane-releases/releases/tag/v1.0.12-beta).
 
